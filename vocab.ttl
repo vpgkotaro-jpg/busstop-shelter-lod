@@ -1,0 +1,57 @@
+@base <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl> .
+@prefix : <#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix gtfs: <http://vocab.gtfs.org/terms#> .
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<> a owl:Ontology ;
+  dcterms:title "バス停の屋根と待ち時間の語彙"@ja, "Bus stop shelter and waiting time vocabulary"@en ;
+  dcterms:creator "黒崎耕太郎" ;
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> .
+
+:Platform a owl:Class ; rdfs:subClassOf gtfs:Stop ;
+  rdfs:label "のりば"@ja, "Bus platform"@en ;
+  rdfs:comment "GTFSのstopsの1行。同じ停留所でも向きごとに別ののりばになる。"@ja .
+:MeshCell a owl:Class ; rdfs:label "500mメッシュ"@ja, "500 m census mesh cell"@en ;
+  rdfs:comment "地域メッシュ統計の2分の1地域メッシュ。dcterms:identifier はメッシュコード。"@ja .
+
+:RecordStatus a owl:Class ; rdfs:subClassOf skos:Concept ; rdfs:label "記録の状態"@ja, "Record status"@en .
+:recordScheme a skos:ConceptScheme ; skos:prefLabel "OpenStreetMapでの記録の状態"@ja, "Record status in OpenStreetMap"@en ;
+  skos:definition "「ない」と「分からない」を分けるための4区分。"@ja .
+:recordYes a :RecordStatus ; skos:inScheme :recordScheme ; skos:prefLabel "あると記録"@ja, "Recorded as present"@en .
+:recordNo a :RecordStatus ; skos:inScheme :recordScheme ; skos:prefLabel "ないと記録"@ja, "Recorded as absent"@en .
+:recordUnknown a :RecordStatus ; skos:inScheme :recordScheme ; skos:prefLabel "分からない"@ja, "Unknown"@en ;
+  skos:narrower :recordMissing, :recordNoStop .
+:recordMissing a :RecordStatus ; skos:inScheme :recordScheme ; skos:broader :recordUnknown ;
+  skos:prefLabel "停留所はあるが記録なし"@ja, "Stop mapped, tag missing"@en .
+:recordNoStop a :RecordStatus ; skos:inScheme :recordScheme ; skos:broader :recordUnknown ;
+  skos:prefLabel "停留所が地図にない"@ja, "Stop not on the map"@en ;
+  skos:definition "のりばから30m以内に highway=bus_stop の点が見つからない。"@ja .
+
+:shelterRecord a owl:ObjectProperty ; rdfs:domain :Platform ; rdfs:range :RecordStatus ;
+  rdfs:label "屋根の記録"@ja, "shelter record"@en ; rdfs:comment "対応する点の shelter タグ。"@ja .
+:benchRecord a owl:ObjectProperty ; rdfs:domain :Platform ; rdfs:range :RecordStatus ;
+  rdfs:label "ベンチの記録"@ja, "bench record"@en ; rdfs:comment "対応する点の bench タグ。"@ja .
+:matchedNode a owl:ObjectProperty ; rdfs:domain :Platform ;
+  rdfs:label "対応するOSMの点"@ja, "matched OSM node"@en ;
+  rdfs:comment "30m以内で一番近い highway=bus_stop の点。近さだけで選んだので owl:sameAs にはしていない。"@ja .
+:matchDistance a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ;
+  rdfs:label "対応する点までの距離（m）"@ja, "distance to matched node (m)"@en .
+:ward a owl:ObjectProperty ; rdfs:domain :Platform ; rdfs:label "区（統計LODの標準地域コード）"@ja, "ward"@en ;
+  rdfs:comment "その区のコミュニティバスのデータに載っているのりば。"@ja .
+:mesh a owl:ObjectProperty ; rdfs:domain :Platform ; rdfs:range :MeshCell ; rdfs:label "のりばを含むメッシュ"@ja, "mesh cell"@en .
+:population a owl:DatatypeProperty ; rdfs:domain :MeshCell ; rdfs:range xsd:integer ; rdfs:label "人口（2020年国勢調査）"@ja, "population, 2020 census"@en .
+:population65plus a owl:DatatypeProperty ; rdfs:domain :MeshCell ; rdfs:range xsd:integer ; rdfs:label "65歳以上人口（2020年国勢調査）"@ja, "population aged 65+, 2020 census"@en .
+:departuresPerWeekday a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "平日1日の発車本数"@ja, "departures per weekday"@en .
+:departuresDaytime a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "9〜16時の発車本数"@ja, "departures 9:00-16:00"@en .
+:longestGapDaytime a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "9〜16時で一番長い便の間隔（分）"@ja, "longest gap 9:00-16:00 (min)"@en .
+:meanWaitDaytime a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:decimal ;
+  rdfs:label "日中の平均待ち時間（分）"@ja, "mean daytime wait (min)"@en ;
+  rdfs:comment "9〜16時に時刻を見ずに来た人の平均。便の間隔の2乗の和÷間隔の和÷2。時刻を調べて来る人の待ちはこれより短い。"@ja .
+:priorityScore a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "確かめる優先度"@ja, "priority score"@en ;
+  rdfs:comment "meanWaitDaytime × メッシュの population65plus。屋根ありと記録されたのりばには付けない。ないと記録されたのりばには付ける（記録が今も合っているかを確かめる対象）。"@ja .
+:priorityRank a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "優先度の順位"@ja, "priority rank"@en .

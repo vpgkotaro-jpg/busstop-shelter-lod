@@ -1,0 +1,10 @@
+# 先に歩いて確かめたい30のりば
+PREFIX bsv: <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT ?順位 ?名前 ?待ち分 ?高齢者 ?記録 WHERE {
+  ?s bsv:priorityRank ?順位 ; rdfs:label ?名前 ; bsv:meanWaitDaytime ?待ち分 ;
+     bsv:mesh/bsv:population65plus ?高齢者 ; bsv:shelterRecord/skos:prefLabel ?記録 .
+  FILTER(LANG(?記録) = "ja" && ?順位 <= 30)
+} ORDER BY ?順位

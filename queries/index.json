@@ -1,0 +1,22 @@
+[
+ {
+  "file": "1_unknown_by_ward.rq",
+  "title": "区ごとに、屋根の有無が「分からない」のりばの割合"
+ },
+ {
+  "file": "2_walk_first.rq",
+  "title": "先に歩いて確かめたい30のりば"
+ },
+ {
+  "file": "3_confirmed_no_shelter.rq",
+  "title": "1日10本以上あり、屋根もベンチも「ない」と記録されたのりば"
+ },
+ {
+  "file": "4_add_tag_only.rq",
+  "title": "OSMに点はあり、屋根のタグを足すだけでよいのりば"
+ },
+ {
+  "file": "5_mesh_many.rq",
+  "title": "屋根の有無が分からないのりばが集まるメッシュ"
+ }
+]

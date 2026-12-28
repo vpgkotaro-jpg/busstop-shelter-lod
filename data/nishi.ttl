@@ -1,0 +1,1330 @@
+@prefix bsv: <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix gtfs: <http://vocab.gtfs.org/terms#> .
+@prefix osmn: <https://www.openstreetmap.org/node/> .
+@prefix pos: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sac: <http://data.e-stat.go.jp/lod/sac/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s10_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "中野林南"@ja ;
+    dcterms:identifier "10_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8897430201514 ;
+    pos:long 139.580712346234 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 36.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964663> ;
+    bsv:priorityRank 243 ;
+    bsv:priorityScore 14934 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s10_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "中野林南"@ja ;
+    dcterms:identifier "10_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8897891960154 ;
+    pos:long 139.580725757279 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964663> ;
+    bsv:priorityRank 253 ;
+    bsv:priorityScore 14533 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s11_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "みらい前"@ja ;
+    dcterms:identifier "11_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8918541509035 ;
+    pos:long 139.57906148343 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 36.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964761> ;
+    bsv:priorityRank 297 ;
+    bsv:priorityScore 9763 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s11_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "みらい前"@ja ;
+    dcterms:identifier "11_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8918802259936 ;
+    pos:long 139.579119150919 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964761> ;
+    bsv:priorityRank 302 ;
+    bsv:priorityScore 9500 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s12_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "二ツ宮南"@ja ;
+    dcterms:identifier "12_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8929938640444 ;
+    pos:long 139.57763939656 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 36.1 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964761> ;
+    bsv:priorityRank 298 ;
+    bsv:priorityScore 9741 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s12_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "二ツ宮南"@ja ;
+    dcterms:identifier "12_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8930411244585 ;
+    pos:long 139.577601845637 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964761> ;
+    bsv:priorityRank 303 ;
+    bsv:priorityScore 9500 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s13_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "二ツ宮"@ja ;
+    dcterms:identifier "13_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8959809579245 ;
+    pos:long 139.577713686824 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 0 ;
+    bsv:matchedNode osmn:2756130096 ;
+    bsv:meanWaitDaytime 35.9 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964763> ;
+    bsv:priorityRank 323 ;
+    bsv:priorityScore 7760 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s13_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "二ツ宮"@ja ;
+    dcterms:identifier "13_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8958657988437 ;
+    pos:long 139.57762115062 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 1 ;
+    bsv:matchedNode osmn:10931083774 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964763> ;
+    bsv:priorityRank 324 ;
+    bsv:priorityScore 7601 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s14_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "二ツ宮新道"@ja ;
+    dcterms:identifier "14_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8957904671982 ;
+    pos:long 139.579487255023 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 4 ;
+    bsv:matchedNode osmn:2865705245 ;
+    bsv:meanWaitDaytime 35.9 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964761> ;
+    bsv:priorityRank 299 ;
+    bsv:priorityScore 9699 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s14_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "二ツ宮新道"@ja ;
+    dcterms:identifier "14_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8957334307447 ;
+    pos:long 139.579344427403 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 11 ;
+    bsv:matchedNode osmn:2756130095 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964761> ;
+    bsv:priorityRank 301 ;
+    bsv:priorityScore 9501 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s15_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "飯田宿"@ja ;
+    dcterms:identifier "15_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8972046578915 ;
+    pos:long 139.584472281183 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.9 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964764> ;
+    bsv:priorityRank 307 ;
+    bsv:priorityScore 8247 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s15_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "飯田宿"@ja ;
+    dcterms:identifier "15_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8971122537292 ;
+    pos:long 139.585140172807 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 6 ;
+    bsv:matchedNode osmn:2865705223 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964764> ;
+    bsv:priorityRank 314 ;
+    bsv:priorityScore 8095 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s16_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "飯田自治会館"@ja ;
+    dcterms:identifier "16_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8970563558604 ;
+    pos:long 139.587827656559 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.8 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964773> ;
+    bsv:priorityRank 317 ;
+    bsv:priorityScore 7945 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s16_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "飯田自治会館"@ja ;
+    dcterms:identifier "16_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8972288602987 ;
+    pos:long 139.588887678562 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 29 ;
+    bsv:matchedNode osmn:2756094418 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964773> ;
+    bsv:priorityRank 322 ;
+    bsv:priorityScore 7816 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s17_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "佐知川東"@ja ;
+    dcterms:identifier "17_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8994869394826 ;
+    pos:long 139.586930501558 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 26 ;
+    bsv:matchedNode osmn:2756094413 ;
+    bsv:meanWaitDaytime 35.7 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964764> ;
+    bsv:priorityRank 309 ;
+    bsv:priorityScore 8218 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s17_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "佐知川東"@ja ;
+    dcterms:identifier "17_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8994661942529 ;
+    pos:long 139.587685283156 ;
+    bsv:benchRecord bsv:recordNo ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 2 ;
+    bsv:matchedNode osmn:5335927023 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964773> ;
+    bsv:priorityRank 321 ;
+    bsv:priorityScore 7820 ;
+    bsv:shelterRecord bsv:recordNo ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s18_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "佐知川"@ja ;
+    dcterms:identifier "18_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8996873255611 ;
+    pos:long 139.585020608814 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 6 ;
+    bsv:matchedNode osmn:2756130097 ;
+    bsv:meanWaitDaytime 35.7 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964764> ;
+    bsv:priorityRank 310 ;
+    bsv:priorityScore 8206 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s18_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "佐知川"@ja ;
+    dcterms:identifier "18_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8997488798524 ;
+    pos:long 139.584820926768 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 25 ;
+    bsv:matchedNode osmn:2756130097 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964764> ;
+    bsv:priorityRank 313 ;
+    bsv:priorityScore 8106 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s19_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "市営住宅前"@ja ;
+    dcterms:identifier "19_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9004763467169 ;
+    pos:long 139.581031212579 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 8 ;
+    bsv:matchedNode osmn:10933853267 ;
+    bsv:meanWaitDaytime 35.6 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964861> ;
+    bsv:priorityRank 271 ;
+    bsv:priorityScore 12149 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s19_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "市営住宅前"@ja ;
+    dcterms:identifier "19_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9005263049446 ;
+    pos:long 139.581212077441 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 3 ;
+    bsv:matchedNode osmn:2756130098 ;
+    bsv:meanWaitDaytime 35.3 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964861> ;
+    bsv:priorityRank 276 ;
+    bsv:priorityScore 12028 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s1_0> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "市民医療センター"@ja ;
+    dcterms:identifier "1_0" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.882195015394 ;
+    pos:long 139.598660389893 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 5 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 9 ;
+    bsv:matchedNode osmn:11475453338 ;
+    bsv:meanWaitDaytime 36.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964574> ;
+    bsv:priorityRank 362 ;
+    bsv:priorityScore 2571 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s20_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "金山神社"@ja ;
+    dcterms:identifier "20_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9019434652966 ;
+    pos:long 139.578009048354 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 3 ;
+    bsv:matchedNode osmn:10933853266 ;
+    bsv:meanWaitDaytime 35.6 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964861> ;
+    bsv:priorityRank 272 ;
+    bsv:priorityScore 12149 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s20_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "金山神社"@ja ;
+    dcterms:identifier "20_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9019907203678 ;
+    pos:long 139.578105607875 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 1 ;
+    bsv:matchedNode osmn:2756130099 ;
+    bsv:meanWaitDaytime 35.3 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964861> ;
+    bsv:priorityRank 275 ;
+    bsv:priorityScore 12038 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s21_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "プラザ南"@ja ;
+    dcterms:identifier "21_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9037587687064 ;
+    pos:long 139.57850057311 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.6 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964861> ;
+    bsv:priorityRank 273 ;
+    bsv:priorityScore 12133 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s21_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "プラザ南"@ja ;
+    dcterms:identifier "21_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9033869061307 ;
+    pos:long 139.578189394992 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.3 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964861> ;
+    bsv:priorityRank 274 ;
+    bsv:priorityScore 12050 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s22_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "プラザ中央"@ja ;
+    dcterms:identifier "22_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9057067675339 ;
+    pos:long 139.579653061043 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.5 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964863> ;
+    bsv:priorityRank 35 ;
+    bsv:priorityScore 29179 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s22_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "プラザ中央"@ja ;
+    dcterms:identifier "22_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9062228129164 ;
+    pos:long 139.579248860137 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964863> ;
+    bsv:priorityRank 36 ;
+    bsv:priorityScore 29046 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s23_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "アカシヤ通り"@ja ;
+    dcterms:identifier "23_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9094414448344 ;
+    pos:long 139.576750507904 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.5 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964961> ;
+    bsv:priorityRank 71 ;
+    bsv:priorityScore 24214 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s23_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "アカシヤ通り"@ja ;
+    dcterms:identifier "23_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9092622470982 ;
+    pos:long 139.576659427075 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964961> ;
+    bsv:priorityRank 75 ;
+    bsv:priorityScore 24159 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s24_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "団地入口"@ja ;
+    dcterms:identifier "24_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9114891465365 ;
+    pos:long 139.577765098368 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.5 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964961> ;
+    bsv:priorityRank 72 ;
+    bsv:priorityScore 24214 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s24_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "団地入口"@ja ;
+    dcterms:identifier "24_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9113393660153 ;
+    pos:long 139.577827534214 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964961> ;
+    bsv:priorityRank 76 ;
+    bsv:priorityScore 24159 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s25_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "新屋敷"@ja ;
+    dcterms:identifier "25_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9123864880147 ;
+    pos:long 139.576741008075 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 12 ;
+    bsv:matchedNode osmn:2549848460 ;
+    bsv:meanWaitDaytime 35.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964961> ;
+    bsv:priorityRank 74 ;
+    bsv:priorityScore 24175 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s25_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "新屋敷"@ja ;
+    dcterms:identifier "25_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9124828376158 ;
+    pos:long 139.57664308117 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 12 ;
+    bsv:matchedNode osmn:2549848460 ;
+    bsv:meanWaitDaytime 35.5 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964961> ;
+    bsv:priorityRank 73 ;
+    bsv:priorityScore 24193 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s26_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "赤羽根自治会館入口"@ja ;
+    dcterms:identifier "26_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9139492487084 ;
+    pos:long 139.571944740038 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 9 ;
+    bsv:matchedNode osmn:2551733015 ;
+    bsv:meanWaitDaytime 35.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964954> ;
+    bsv:priorityRank 88 ;
+    bsv:priorityScore 22850 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s26_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "赤羽根自治会館入口"@ja ;
+    dcterms:identifier "26_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9140724230962 ;
+    pos:long 139.571803965678 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 4 ;
+    bsv:matchedNode osmn:2551731788 ;
+    bsv:meanWaitDaytime 35.6 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964954> ;
+    bsv:priorityRank 87 ;
+    bsv:priorityScore 22954 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s27_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "赤羽根西"@ja ;
+    dcterms:identifier "27_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9141041349683 ;
+    pos:long 139.569498307526 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 0 ;
+    bsv:matchedNode osmn:8805458708 ;
+    bsv:meanWaitDaytime 35.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964954> ;
+    bsv:priorityRank 89 ;
+    bsv:priorityScore 22850 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s27_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "赤羽根西"@ja ;
+    dcterms:identifier "27_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9142501526079 ;
+    pos:long 139.568839445958 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 3 ;
+    bsv:matchedNode osmn:8805458709 ;
+    bsv:meanWaitDaytime 35.7 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964954> ;
+    bsv:priorityRank 86 ;
+    bsv:priorityScore 22996 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s28_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "西遊馬"@ja ;
+    dcterms:identifier "28_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9144762024134 ;
+    pos:long 139.565951670164 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 3 ;
+    bsv:matchedNode osmn:2549842180 ;
+    bsv:meanWaitDaytime 35.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964953> ;
+    bsv:priorityRank 175 ;
+    bsv:priorityScore 18342 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s28_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "西遊馬"@ja ;
+    dcterms:identifier "28_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9145009631073 ;
+    pos:long 139.566493715656 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.7 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964953> ;
+    bsv:priorityRank 172 ;
+    bsv:priorityScore 18504 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s29_0> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "指扇駅"@ja ;
+    dcterms:identifier "29_0" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9168833912956 ;
+    pos:long 139.565384140889 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 12 ;
+    bsv:departuresPerWeekday 20 ;
+    bsv:longestGapDaytime 47 ;
+    bsv:matchDistance 2 ;
+    bsv:matchedNode osmn:10933853246 ;
+    bsv:meanWaitDaytime 19.3 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974051> ;
+    bsv:priorityRank 269 ;
+    bsv:priorityScore 12220 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s2_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "加茂川団地入口"@ja ;
+    dcterms:identifier "2_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8844460740057 ;
+    pos:long 139.596985389181 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 5 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 2 ;
+    bsv:matchedNode osmn:11474970621 ;
+    bsv:meanWaitDaytime 36.3 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964672> ;
+    bsv:priorityRank 333 ;
+    bsv:priorityScore 6242 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s2_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "加茂川団地入口"@ja ;
+    dcterms:identifier "2_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.884309735452 ;
+    pos:long 139.596991488776 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 1 ;
+    bsv:matchedNode osmn:11474970622 ;
+    bsv:meanWaitDaytime 35.3 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964672> ;
+    bsv:priorityRank 334 ;
+    bsv:priorityScore 6078 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s30_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "指扇別所"@ja ;
+    dcterms:identifier "30_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9191707804053 ;
+    pos:long 139.565914209317 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974051> ;
+    bsv:priorityRank 97 ;
+    bsv:priorityScore 22379 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s30_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "指扇別所"@ja ;
+    dcterms:identifier "30_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9188149109767 ;
+    pos:long 139.566339619974 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 36.0 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974051> ;
+    bsv:priorityRank 90 ;
+    bsv:priorityScore 22725 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s31_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "宝来指扇"@ja ;
+    dcterms:identifier "31_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9226951579207 ;
+    pos:long 139.562785493107 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974053> ;
+    bsv:priorityRank 39 ;
+    bsv:priorityScore 28058 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s31_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "宝来指扇"@ja ;
+    dcterms:identifier "31_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9227266530424 ;
+    pos:long 139.562951119501 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 36.0 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974053> ;
+    bsv:priorityRank 37 ;
+    bsv:priorityScore 28548 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s32_0> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "指扇病院"@ja ;
+    dcterms:identifier "32_0" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9226761168725 ;
+    pos:long 139.561037209205 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 12 ;
+    bsv:departuresPerWeekday 20 ;
+    bsv:longestGapDaytime 53 ;
+    bsv:meanWaitDaytime 18.5 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974044> ;
+    bsv:priorityRank 316 ;
+    bsv:priorityScore 7951 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s33_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "指扇公民館"@ja ;
+    dcterms:identifier "33_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9249129535658 ;
+    pos:long 139.57199692039 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.6 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974054> ;
+    bsv:priorityRank 239 ;
+    bsv:priorityScore 15407 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s33_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "指扇公民館"@ja ;
+    dcterms:identifier "33_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.924808481371 ;
+    pos:long 139.570897440707 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 36.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974054> ;
+    bsv:priorityRank 235 ;
+    bsv:priorityScore 15781 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s34_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "西区役所"@ja ;
+    dcterms:identifier "34_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9259696482271 ;
+    pos:long 139.580041894313 ;
+    bsv:benchRecord bsv:recordNo ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 2 ;
+    bsv:matchedNode osmn:8711328252 ;
+    bsv:meanWaitDaytime 35.7 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974161> ;
+    bsv:priorityRank 356 ;
+    bsv:priorityScore 3496 ;
+    bsv:shelterRecord bsv:recordNo ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s34_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "西区役所"@ja ;
+    dcterms:identifier "34_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9261660926997 ;
+    pos:long 139.579940516838 ;
+    bsv:benchRecord bsv:recordNo ;
+    bsv:departuresDaytime 5 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 2 ;
+    bsv:matchedNode osmn:8711328253 ;
+    bsv:meanWaitDaytime 36.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974161> ;
+    bsv:priorityRank 354 ;
+    bsv:priorityScore 3564 ;
+    bsv:shelterRecord bsv:recordNo ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s35_0> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "西大宮駅"@ja ;
+    dcterms:identifier "35_0" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.9225739077454 ;
+    pos:long 139.579870645913 ;
+    bsv:benchRecord bsv:recordNo ;
+    bsv:departuresDaytime 5 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 2 ;
+    bsv:matchedNode osmn:8711328259 ;
+    bsv:meanWaitDaytime 36.3 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974063> ;
+    bsv:shelterRecord bsv:recordYes ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s3_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "加茂川団地南"@ja ;
+    dcterms:identifier "3_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8868455966307 ;
+    pos:long 139.598064531565 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 5 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 28 ;
+    bsv:matchedNode osmn:11474805912 ;
+    bsv:meanWaitDaytime 36.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964672> ;
+    bsv:priorityRank 332 ;
+    bsv:priorityScore 6255 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s3_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "加茂川団地南"@ja ;
+    dcterms:identifier "3_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8869077220048 ;
+    pos:long 139.598050485505 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.3 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964672> ;
+    bsv:priorityRank 335 ;
+    bsv:priorityScore 6072 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s4_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "加茂川団地北"@ja ;
+    dcterms:identifier "4_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8895971803733 ;
+    pos:long 139.596093792432 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 5 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 36.5 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964674> ;
+    bsv:priorityRank 44 ;
+    bsv:priorityScore 26464 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s4_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "加茂川団地北"@ja ;
+    dcterms:identifier "4_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8894738360443 ;
+    pos:long 139.596227947776 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.3 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964674> ;
+    bsv:priorityRank 57 ;
+    bsv:priorityScore 25607 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s5_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "前通"@ja ;
+    dcterms:identifier "5_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8910958466948 ;
+    pos:long 139.593908158863 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 5 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 36.5 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964674> ;
+    bsv:priorityRank 45 ;
+    bsv:priorityScore 26464 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s5_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "前通"@ja ;
+    dcterms:identifier "5_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8911414785338 ;
+    pos:long 139.593945709789 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964674> ;
+    bsv:priorityRank 58 ;
+    bsv:priorityScore 25588 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s6_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "植水公民館前"@ja ;
+    dcterms:identifier "6_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8935796950171 ;
+    pos:long 139.592783071349 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 36.5 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964771> ;
+    bsv:priorityRank 339 ;
+    bsv:priorityScore 5445 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s6_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "植水公民館前"@ja ;
+    dcterms:identifier "6_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8937422128245 ;
+    pos:long 139.592687644466 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964771> ;
+    bsv:priorityRank 342 ;
+    bsv:priorityScore 5252 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s7_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "大宮光陵高校"@ja ;
+    dcterms:identifier "7_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8931040865493 ;
+    pos:long 139.59012985006 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 2 ;
+    bsv:matchedNode osmn:10931589726 ;
+    bsv:meanWaitDaytime 36.4 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964771> ;
+    bsv:priorityRank 340 ;
+    bsv:priorityScore 5429 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s7_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "大宮光陵高校"@ja ;
+    dcterms:identifier "7_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8934069566992 ;
+    pos:long 139.590261520735 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 2 ;
+    bsv:matchedNode osmn:10931589727 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964771> ;
+    bsv:priorityRank 343 ;
+    bsv:priorityScore 5248 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s8_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "三条町"@ja ;
+    dcterms:identifier "8_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.88957599753 ;
+    pos:long 139.586767030782 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 2 ;
+    bsv:matchedNode osmn:10931589718 ;
+    bsv:meanWaitDaytime 36.3 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964664> ;
+    bsv:priorityRank 311 ;
+    bsv:priorityScore 8140 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s8_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "三条町"@ja ;
+    dcterms:identifier "8_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8898596701027 ;
+    pos:long 139.586903070636 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 2 ;
+    bsv:matchedNode osmn:10931589719 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964664> ;
+    bsv:priorityRank 319 ;
+    bsv:priorityScore 7886 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s9_1> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "中野林"@ja ;
+    dcterms:identifier "9_1" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8910346434826 ;
+    pos:long 139.583980997577 ;
+    bsv:benchRecord bsv:recordMissing ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:matchDistance 2 ;
+    bsv:matchedNode osmn:10931589717 ;
+    bsv:meanWaitDaytime 36.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964664> ;
+    bsv:priorityRank 312 ;
+    bsv:priorityScore 8119 ;
+    bsv:shelterRecord bsv:recordMissing ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/nishi.ttl#s9_2> a gtfs:Stop,
+        schema:BusStop,
+        bsv:Platform ;
+    rdfs:label "中野林"@ja ;
+    dcterms:identifier "9_2" ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    pos:lat 35.8907393240471 ;
+    pos:long 139.584314566343 ;
+    bsv:benchRecord bsv:recordNoStop ;
+    bsv:departuresDaytime 6 ;
+    bsv:departuresPerWeekday 10 ;
+    bsv:longestGapDaytime 91 ;
+    bsv:meanWaitDaytime 35.2 ;
+    bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964664> ;
+    bsv:priorityRank 320 ;
+    bsv:priorityScore 7884 ;
+    bsv:shelterRecord bsv:recordNoStop ;
+    bsv:ward sac:C11101 .
+

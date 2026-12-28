@@ -1,0 +1,23 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sac: <http://data.e-stat.go.jp/lod/sac/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+sac:C11101 rdfs:label "さいたま市西区"@ja ;
+    skos:exactMatch wd:Q1075040 .
+
+sac:C11102 rdfs:label "さいたま市北区"@ja ;
+    skos:exactMatch wd:Q542542 .
+
+sac:C11104 rdfs:label "さいたま市見沼区"@ja ;
+    skos:exactMatch wd:Q1154570 .
+
+sac:C11106 rdfs:label "さいたま市桜区"@ja ;
+    skos:exactMatch wd:Q1062270 .
+
+sac:C11108 rdfs:label "さいたま市南区"@ja ;
+    skos:exactMatch wd:Q1029251 .
+
+sac:C11110 rdfs:label "さいたま市岩槻区"@ja ;
+    skos:exactMatch wd:Q1184508 .
+

@@ -1,0 +1,10 @@
+# 区ごとに、屋根の有無が「分からない」のりばの割合
+PREFIX bsv: <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT ?区 (COUNT(?s) AS ?のりば) (SUM(?u) AS ?分からない) (ROUND(100 * SUM(?u) / COUNT(?s)) AS ?割合) WHERE {
+  ?s a bsv:Platform ; bsv:ward ?w ; bsv:shelterRecord ?r .
+  ?w rdfs:label ?区 .
+  BIND(IF(?r IN (bsv:recordMissing, bsv:recordNoStop), 1, 0) AS ?u)
+} GROUP BY ?区 ORDER BY DESC(?割合)

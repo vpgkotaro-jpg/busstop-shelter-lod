@@ -1,0 +1,24 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix bsv: <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl#> .
+@prefix : <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/shapes.ttl#> .
+
+:PlatformShape a sh:NodeShape ; sh:targetClass bsv:Platform ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path geo:lat ; sh:datatype xsd:decimal ; sh:minInclusive 35.8 ; sh:maxInclusive 36.05 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path geo:long ; sh:datatype xsd:decimal ; sh:minInclusive 139.5 ; sh:maxInclusive 139.8 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path bsv:shelterRecord ; sh:in ( bsv:recordYes bsv:recordNo bsv:recordMissing bsv:recordNoStop ) ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path bsv:benchRecord ; sh:in ( bsv:recordYes bsv:recordNo bsv:recordMissing bsv:recordNoStop ) ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path bsv:ward ; sh:nodeKind sh:IRI ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path bsv:mesh ; sh:class bsv:MeshCell ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path bsv:matchedNode ; sh:nodeKind sh:IRI ; sh:maxCount 1 ] ;
+  sh:property [ sh:path bsv:matchDistance ; sh:maxInclusive 30 ; sh:maxCount 1 ] ;
+  # "not on the map" and "matched to a node" cannot both be true
+  sh:xone ( [ sh:property [ sh:path bsv:shelterRecord ; sh:hasValue bsv:recordNoStop ] ]
+            [ sh:property [ sh:path bsv:matchedNode ; sh:minCount 1 ] ] ) .
+
+:MeshShape a sh:NodeShape ; sh:targetClass bsv:MeshCell ;
+  sh:property [ sh:path bsv:population65plus ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path bsv:population ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ] .

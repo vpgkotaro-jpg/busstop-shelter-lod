@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>バス停の屋根「分からない」LOD</title>
+<meta name="description" content="さいたま市の区コミュニティバス400のりばの待ち時間と、屋根の記録の空白をつないだLinked Open Data">
+<link rel="alternate" type="text/turtle" href="data/all.ttl">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{--ink:#17324a;--sub:#5b6b78;--line:#d5dde3;--bg:#f6f8f9;--card:#fff;--unk:#d1495b;--no:#edae49;--yes:#00798c;--focus:#0b63ce}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Hiragino Sans","Noto Sans JP",system-ui,sans-serif}
+main,header{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding-top:36px}
+h1{font-size:clamp(24px,4.4vw,38px);line-height:1.35;margin:0 0 12px}
+h2{font-size:22px;margin:48px 0 8px}
+p{margin:0 0 12px;max-width:46em}
+a{color:var(--focus)}
+.bars{display:grid;gap:8px;margin:18px 0 6px;max-width:720px}
+.bar{display:grid;grid-template-columns:4.5em 1fr 9em;gap:10px;align-items:center;font-size:14px;background:none;border:0;padding:4px 0;color:inherit;text-align:left;font-family:inherit;cursor:pointer;width:100%}
+.bar[aria-pressed=true]{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.trk{display:flex;height:20px;border-radius:3px;overflow:hidden;background:var(--line)}
+.trk i{display:block}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--sub)}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;background:var(--c)}
+.wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;margin-top:14px}
+#map{height:540px;border-radius:6px;border:1px solid var(--line)}
+#side{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px;font-size:14px;height:540px;overflow:auto}
+#side h3{margin:0 0 6px;font-size:18px}
+#side dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin:0 0 12px}
+#side dt{color:var(--sub)}#side dd{margin:0;overflow-wrap:anywhere}
+#side ol{padding-left:2em;margin:0}
+#side li button{font:inherit;color:var(--focus);background:none;border:0;padding:3px 0;cursor:pointer;text-align:left}
+label{font-size:14px}
+textarea{width:100%;height:230px;font:13px/1.55 ui-monospace,Menlo,monospace;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:inherit}
+select,.run{font:inherit;padding:7px 12px;border:1px solid var(--line);border-radius:5px;background:var(--card);color:inherit;max-width:100%}
+.run{background:var(--ink);color:#fff;border-color:var(--ink);cursor:pointer}.run:disabled{opacity:.55}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.out{overflow:auto;max-height:420px;margin-top:12px}
+table{border-collapse:collapse;font-size:14px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:5px 10px;text-align:left;white-space:nowrap}
+#st{font-size:14px;color:var(--sub);min-height:1.7em;margin-top:6px}
+ul{padding-left:1.3em;max-width:48em}
+footer{max-width:1080px;margin:56px auto 0;padding:18px 20px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
+@media(max-width:820px){.wrap{grid-template-columns:1fr}#map{height:400px}#side{height:auto;max-height:420px}.bar{grid-template-columns:4em 1fr}.bar b{grid-column:2;font-weight:400}}
+</style>
+</head>
+<body>
+<header>
+<h1>バス停の屋根「分からない」LOD</h1>
+<p>さいたま市の区コミュニティバス400のりばについて、時刻表から出した待ち時間、OpenStreetMapの屋根の記録、周りに住む65歳以上の人数を1つのグラフにつないだデータです。</p>
+<p>400のうち223は、屋根があるかどうか分かりません。しかも区で大きく偏っていて、岩槻区は97%、南区は0%です。岩槻区は平均待ちの中央値も45.7分で6区の中で一番長く、最初に歩いて確かめる場所の候補です。</p>
+<div class="bars" id="bars" aria-label="区ごとの屋根の記録"></div>
+<div class="key"><span style="--c:var(--unk)">分からない（記録なし・地図に停留所なし）</span><span style="--c:var(--no)">屋根なしと記録</span><span style="--c:var(--yes)">屋根ありと記録</span></div>
+</header>
+<main>
+<h2>地図で見る</h2>
+<p>点の大きさは日中の平均待ち時間です。点か右の一覧を選ぶと、そののりばのデータとURIが出ます。</p>
+<label><input type="checkbox" id="unk"> 屋根の有無が分からないのりばだけ</label>
+<div class="wrap"><div id="map"></div><div id="side" aria-live="polite"></div></div>
+
+<h2>SPARQLで問い合わせる</h2>
+<p>サーバーは使わず、このページの中でTurtleを読んで答えます。</p>
+<p><select id="qs" aria-label="問い合わせの例"></select> <button class="run" id="run">実行</button></p>
+<textarea id="q" spellcheck="false" aria-label="SPARQL"></textarea>
+<div id="st" role="status"></div><div class="out" id="out"></div>
+
+<h2>データを使う</h2>
+<ul>
+<li><a href="data/all.ttl">data/all.ttl</a>（全部入りのTurtle）。区ごとのファイルは <a href="data/iwatsuki.ttl">岩槻</a>・<a href="data/minuma.ttl">見沼</a>・<a href="data/nishi.ttl">西</a>・<a href="data/sakura.ttl">桜</a>・<a href="data/kita.ttl">北</a>・<a href="data/minami.ttl">南</a></li>
+<li><a href="vocab.ttl">vocab.ttl</a>（語彙）、<a href="data/dataset.ttl">data/dataset.ttl</a>（出どころとライセンス）、<a href="shapes.ttl">shapes.ttl</a>（SHACLの検査）</li>
+<li>のりばのURIは <code>data/iwatsuki.ttl#s17_1</code> の形で、開くとその区のTurtleが返ります</li>
+<li>つなぎ先は、統計LODの標準地域コード、Wikidataの区、OpenStreetMapの点、GTFS語彙です</li>
+</ul>
+<h2>読むときの注意</h2>
+<ul>
+<li>待ち時間は、9〜16時に時刻を見ずに来た人の平均です。1日5本以下ののりばでは時刻を調べて来る人が多く、実際の待ちはこれより短くなります</li>
+<li>「停留所が地図にない」は、30m以内にOpenStreetMapの停留所が見つからないという意味です。現地に停留所や屋根がないという意味ではありません</li>
+<li>「分からない」のりば全体の待ちは、分かるのりばより長く出ます。これは待ちの長い岩槻区が多く入るためで、同じ区の中で比べると差はほとんどありません</li>
+<li>のりばとOpenStreetMapの点は距離だけで対応させています。向かい合う2つののりばが同じ点に当たったものが8組あります</li>
+<li>OpenStreetMapと時刻表は2026年10月29日に取得したものです。現地での確認はまだしていません</li>
+</ul>
+</main>
+<footer>データ：ODbL 1.0。出典：さいたま市 区コミュニティバスGTFS-JP（CC BY 4.0）、© OpenStreetMap contributors（ODbL）、総務省統計局 2020年国勢調査 地域メッシュ統計（加工して作成）。コード：MIT。作成：黒崎耕太郎。<a href="https://github.com/vpgkotaro-jpg/busstop-shelter-lod">GitHub</a></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const KIND={recordYes:'yes',recordNo:'no',recordMissing:'unk',recordNoStop:'unk'};
+const JA={recordYes:'あると記録',recordNo:'ないと記録',recordMissing:'停留所はあるが記録なし',recordNoStop:'停留所が地図にない'};
+const css=getComputedStyle(document.documentElement), col=k=>css.getPropertyValue('--'+k).trim();
+let D=[], ward='';
+const map=L.map('map').setView([35.91,139.65],11);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(map);
+const layer=L.layerGroup().addTo(map);
+function show(d){
+  $('side').innerHTML=`<h3>${esc(d.name)}</h3><dl><dt>区</dt><dd>${d.ward}</dd><dt>平均待ち</dt><dd>${d.wait==null?'日中の便なし':Math.round(d.wait)+'分'}</dd><dt>一番長い間隔</dt><dd>${d.gap==null?'―':Math.round(d.gap)+'分'}</dd><dt>平日の本数</dt><dd>${d.perDay}本</dd><dt>屋根</dt><dd>${JA[d.shelter]}</dd><dt>ベンチ</dt><dd>${JA[d.bench]}</dd><dt>65歳以上</dt><dd>${d.p65}人（500mメッシュ）</dd><dt>URI</dt><dd><a href="${d.uri}">${d.uri.split('/').pop()}</a></dd>${d.osm?`<dt>OSMの点</dt><dd><a href="https://www.openstreetmap.org/node/${d.osm}">${d.osm}</a></dd>`:''}</dl>
+  <p><a href="https://www.openstreetmap.org/edit#map=20/${d.lat}/${d.lon}">現地を見た人がOpenStreetMapに書き足す</a></p><button class="run" id="back">一覧に戻る</button>`;
+  $('back').onclick=list;
+}
+const pick=()=>D.filter(d=>(!ward||d.ward===ward)&&(!$('unk').checked||KIND[d.shelter]==='unk'));
+function list(){
+  const t=pick().filter(d=>d.score>0).slice(0,30);
+  $('side').innerHTML=`<h3>先に確かめたいのりば${ward?'（'+ward+'）':''}</h3><p>平均待ち×65歳以上の人数の順</p><ol>${t.map(d=>`<li><button data-u="${d.uri}">${esc(d.name)}　${Math.round(d.wait)}分・${d.p65}人</button></li>`).join('')}</ol>`;
+  $('side').querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>{const d=D.find(x=>x.uri===b.dataset.u);map.setView([d.lat,d.lon],16);show(d)});
+}
+function draw(fit){
+  layer.clearLayers(); const p=pick();
+  p.forEach(d=>L.circleMarker([d.lat,d.lon],{radius:3+Math.sqrt(d.wait||0)*.75,color:'#fff',weight:1,fillColor:col(KIND[d.shelter]),fillOpacity:.85}).on('click',()=>show(d)).addTo(layer));
+  if(fit&&p.length)map.fitBounds(p.map(d=>[d.lat,d.lon]),{padding:[20,20]}); list();
+}
+function bars(){
+  const w=[...new Set(D.map(d=>d.ward))].map(k=>{const a=D.filter(d=>d.ward===k),n=x=>a.filter(d=>KIND[d.shelter]===x).length;return{k,t:a.length,unk:n('unk'),no:n('no'),yes:n('yes')}}).sort((a,b)=>b.unk/b.t-a.unk/a.t);
+  $('bars').innerHTML=w.map(x=>`<button class="bar" data-w="${x.k}" aria-pressed="false"><span>${x.k}</span><span class="trk">${['unk','no','yes'].map(k=>`<i style="width:${100*x[k]/x.t}%;background:var(--${k})"></i>`).join('')}</span><b>分からない ${Math.round(100*x.unk/x.t)}%</b></button>`).join('');
+  $('bars').querySelectorAll('button').forEach(b=>b.onclick=()=>{ward=ward===b.dataset.w?'':b.dataset.w;$('bars').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.w===ward));draw(true)});
+}
+fetch('data/stops.json').then(r=>r.json()).then(j=>{D=j;bars();draw(true)});
+$('unk').onchange=()=>draw(false);
+// SPARQL
+let store;
+const loadStore=()=>store||(store=(async()=>{
+  const ox=await import('https://cdn.jsdelivr.net/npm/oxigraph@0.4/web.js'); await ox.default();
+  const st=new ox.Store();
+  for(const u of ['data/all.ttl','vocab.ttl']) st.load(await(await fetch(u)).text(),{format:'text/turtle',base_iri:new URL(u,'https://vpgkotaro-jpg.github.io/busstop-shelter-lod/').href});
+  return st;
+})().catch(e=>{store=null;throw e}));
+const setQ=async f=>{$('q').value=await(await fetch('queries/'+f)).text()};
+fetch('queries/index.json').then(r=>r.json()).then(l=>{$('qs').innerHTML=l.map(x=>`<option value="${x.file}">${x.title}</option>`).join('');setQ(l[0].file)});
+$('qs').onchange=e=>setQ(e.target.value);
+$('run').onclick=async()=>{
+  $('run').disabled=true;$('out').innerHTML='';$('st').textContent='問い合わせ中…';const t=performance.now();
+  try{
+    const r=(await loadStore()).query($('q').value);
+    if(!Array.isArray(r)||(r[0]&&!(r[0] instanceof Map)))throw new Error('このページで動くのはSELECTだけです');
+    const vars=[...new Set(r.flatMap(b=>[...b.keys()]))], rows=r;
+    const cell=x=>!x?'':x.termType==='NamedNode'?`<a href="${esc(x.value)}">${esc(x.value.split('/').pop())}</a>`:esc(x.value);
+    $('out').innerHTML=`<table><tr>${vars.map(v=>`<th>${esc(v)}</th>`).join('')}</tr>${rows.map(b=>`<tr>${vars.map(v=>`<td>${cell(b.get(v))}</td>`).join('')}</tr>`).join('')}</table>`;
+    $('st').textContent=`${rows.length}件（${((performance.now()-t)/1000).toFixed(1)}秒）`;
+  }catch(x){$('st').textContent='エラー：'+x.message}
+  $('run').disabled=false;
+};
+</script>
+</body>
+</html>

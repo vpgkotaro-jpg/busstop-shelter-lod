@@ -1,0 +1,54 @@
+@base <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl> .
+@prefix : <#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:dataset a dcat:Dataset, void:Dataset ;
+  dcterms:title "バス停の屋根「分からない」LOD"@ja, "Bus stop shelter gap LOD, Saitama City"@en ;
+  dcterms:description "さいたま市の区コミュニティバス（6区）の400のりばの待ち時間、屋根とベンチの記録の状態、周りの65歳以上人口。"@ja ;
+  dcterms:creator "黒崎耕太郎" ;
+  owl:versionInfo "1.0.0" ;
+  dcterms:issued "2026-12-28"^^xsd:date ;
+  dcterms:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+  dcterms:spatial <http://data.e-stat.go.jp/lod/sac/C11100> ;
+  void:vocabulary <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl> ;
+  void:dataDump <all.ttl> ;
+  void:exampleResource <iwatsuki.ttl#s17_1> ;
+  prov:wasDerivedFrom :osm, :census, :gtfs-kita, :gtfs-sakura, :gtfs-minuma, :gtfs-minami, :gtfs-iwatsuki, :gtfs-nishi ;
+  dcat:distribution [ a dcat:Distribution ; dcat:downloadURL <all.ttl> ; dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ] .
+
+:osm a prov:Entity ; dcterms:title "OpenStreetMap highway=bus_stop"@ja ;
+  dcterms:source <https://www.openstreetmap.org/> ; dcterms:rightsHolder "OpenStreetMap contributors" ;
+  dcterms:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+  prov:generatedAtTime "2026-10-29T07:44:49Z"^^xsd:dateTime .
+:census a prov:Entity ; dcterms:title "2020年国勢調査 500mメッシュ 人口及び世帯"@ja ;
+  dcterms:description "表 T001141。人口（総数）は T001141001、65歳以上人口は T001141019。"@ja ;
+  dcterms:source <https://www.e-stat.go.jp/gis> ; dcterms:rightsHolder "総務省統計局"@ja .
+:gtfs-kita a prov:Entity ; dcterms:title "さいたま市 北区コミュニティバス GTFS-JP"@ja ;
+  dcterms:source <https://api.gtfs-data.jp/v2/organizations/saitamacity/feeds/kitakucommunitybus/files/feed.zip> ;
+  dcterms:rightsHolder "さいたま市"@ja ; dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:date "2026-10-29"^^xsd:date .
+:gtfs-sakura a prov:Entity ; dcterms:title "さいたま市 桜区コミュニティバス GTFS-JP"@ja ;
+  dcterms:source <https://api.gtfs-data.jp/v2/organizations/saitamacity/feeds/sakurakucommunitybus/files/feed.zip> ;
+  dcterms:rightsHolder "さいたま市"@ja ; dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:date "2026-10-29"^^xsd:date .
+:gtfs-minuma a prov:Entity ; dcterms:title "さいたま市 見沼区コミュニティバス GTFS-JP"@ja ;
+  dcterms:source <https://api.gtfs-data.jp/v2/organizations/saitamacity/feeds/minumakucommunitybus/files/feed.zip> ;
+  dcterms:rightsHolder "さいたま市"@ja ; dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:date "2026-10-29"^^xsd:date .
+:gtfs-minami a prov:Entity ; dcterms:title "さいたま市 南区コミュニティバス GTFS-JP"@ja ;
+  dcterms:source <https://api.gtfs-data.jp/v2/organizations/saitamacity/feeds/minamikucommunitybus/files/feed.zip> ;
+  dcterms:rightsHolder "さいたま市"@ja ; dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:date "2026-10-29"^^xsd:date .
+:gtfs-iwatsuki a prov:Entity ; dcterms:title "さいたま市 岩槻区コミュニティバス GTFS-JP"@ja ;
+  dcterms:source <https://api.gtfs-data.jp/v2/organizations/saitamacity/feeds/iwatsukikucommunitybus/files/feed.zip> ;
+  dcterms:rightsHolder "さいたま市"@ja ; dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:date "2026-10-29"^^xsd:date .
+:gtfs-nishi a prov:Entity ; dcterms:title "さいたま市 西区コミュニティバス GTFS-JP"@ja ;
+  dcterms:source <https://api.gtfs-data.jp/v2/organizations/saitamacity/feeds/nisikucommunitybus/files/feed.zip> ;
+  dcterms:rightsHolder "さいたま市"@ja ; dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:date "2026-10-29"^^xsd:date .

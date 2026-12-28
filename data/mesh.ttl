@@ -1,0 +1,699 @@
+@prefix bsv: <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964194> a bsv:MeshCell ;
+    dcterms:identifier "533964194" ;
+    bsv:population 2387 ;
+    bsv:population65plus 670 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964284> a bsv:MeshCell ;
+    dcterms:identifier "533964284" ;
+    bsv:population 429 ;
+    bsv:population65plus 60 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964291> a bsv:MeshCell ;
+    dcterms:identifier "533964291" ;
+    bsv:population 364 ;
+    bsv:population65plus 110 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964292> a bsv:MeshCell ;
+    dcterms:identifier "533964292" ;
+    bsv:population 1589 ;
+    bsv:population65plus 451 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964293> a bsv:MeshCell ;
+    dcterms:identifier "533964293" ;
+    bsv:population 2475 ;
+    bsv:population65plus 636 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964381> a bsv:MeshCell ;
+    dcterms:identifier "533964381" ;
+    bsv:population 913 ;
+    bsv:population65plus 161 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964384> a bsv:MeshCell ;
+    dcterms:identifier "533964384" ;
+    bsv:population 1751 ;
+    bsv:population65plus 327 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964482> a bsv:MeshCell ;
+    dcterms:identifier "533964482" ;
+    bsv:population 2415 ;
+    bsv:population65plus 552 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964483> a bsv:MeshCell ;
+    dcterms:identifier "533964483" ;
+    bsv:population 2515 ;
+    bsv:population65plus 493 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964484> a bsv:MeshCell ;
+    dcterms:identifier "533964484" ;
+    bsv:population 3334 ;
+    bsv:population65plus 1000 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964574> a bsv:MeshCell ;
+    dcterms:identifier "533964574" ;
+    bsv:population 203 ;
+    bsv:population65plus 71 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964581> a bsv:MeshCell ;
+    dcterms:identifier "533964581" ;
+    bsv:population 2487 ;
+    bsv:population65plus 767 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964582> a bsv:MeshCell ;
+    dcterms:identifier "533964582" ;
+    bsv:population 2613 ;
+    bsv:population65plus 757 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964583> a bsv:MeshCell ;
+    dcterms:identifier "533964583" ;
+    bsv:population 1838 ;
+    bsv:population65plus 552 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964663> a bsv:MeshCell ;
+    dcterms:identifier "533964663" ;
+    bsv:population 873 ;
+    bsv:population65plus 413 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964664> a bsv:MeshCell ;
+    dcterms:identifier "533964664" ;
+    bsv:population 488 ;
+    bsv:population65plus 224 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964672> a bsv:MeshCell ;
+    dcterms:identifier "533964672" ;
+    bsv:population 511 ;
+    bsv:population65plus 172 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964674> a bsv:MeshCell ;
+    dcterms:identifier "533964674" ;
+    bsv:population 1609 ;
+    bsv:population65plus 726 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964761> a bsv:MeshCell ;
+    dcterms:identifier "533964761" ;
+    bsv:population 652 ;
+    bsv:population65plus 270 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964763> a bsv:MeshCell ;
+    dcterms:identifier "533964763" ;
+    bsv:population 652 ;
+    bsv:population65plus 216 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964764> a bsv:MeshCell ;
+    dcterms:identifier "533964764" ;
+    bsv:population 743 ;
+    bsv:population65plus 230 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964771> a bsv:MeshCell ;
+    dcterms:identifier "533964771" ;
+    bsv:population 475 ;
+    bsv:population65plus 149 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964773> a bsv:MeshCell ;
+    dcterms:identifier "533964773" ;
+    bsv:population 833 ;
+    bsv:population65plus 222 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964861> a bsv:MeshCell ;
+    dcterms:identifier "533964861" ;
+    bsv:population 1490 ;
+    bsv:population65plus 341 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964863> a bsv:MeshCell ;
+    dcterms:identifier "533964863" ;
+    bsv:population 2376 ;
+    bsv:population65plus 821 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964953> a bsv:MeshCell ;
+    dcterms:identifier "533964953" ;
+    bsv:population 1923 ;
+    bsv:population65plus 518 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964954> a bsv:MeshCell ;
+    dcterms:identifier "533964954" ;
+    bsv:population 2285 ;
+    bsv:population65plus 645 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964961> a bsv:MeshCell ;
+    dcterms:identifier "533964961" ;
+    bsv:population 2512 ;
+    bsv:population65plus 682 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965003> a bsv:MeshCell ;
+    dcterms:identifier "533965003" ;
+    bsv:population 2016 ;
+    bsv:population65plus 836 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965004> a bsv:MeshCell ;
+    dcterms:identifier "533965004" ;
+    bsv:population 4573 ;
+    bsv:population65plus 1022 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965012> a bsv:MeshCell ;
+    dcterms:identifier "533965012" ;
+    bsv:population 4612 ;
+    bsv:population65plus 704 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965014> a bsv:MeshCell ;
+    dcterms:identifier "533965014" ;
+    bsv:population 1325 ;
+    bsv:population65plus 176 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965023> a bsv:MeshCell ;
+    dcterms:identifier "533965023" ;
+    bsv:population 4481 ;
+    bsv:population65plus 576 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965024> a bsv:MeshCell ;
+    dcterms:identifier "533965024" ;
+    bsv:population 4600 ;
+    bsv:population65plus 1252 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965031> a bsv:MeshCell ;
+    dcterms:identifier "533965031" ;
+    bsv:population 3088 ;
+    bsv:population65plus 792 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965033> a bsv:MeshCell ;
+    dcterms:identifier "533965033" ;
+    bsv:population 4886 ;
+    bsv:population65plus 879 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965101> a bsv:MeshCell ;
+    dcterms:identifier "533965101" ;
+    bsv:population 2115 ;
+    bsv:population65plus 753 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965102> a bsv:MeshCell ;
+    dcterms:identifier "533965102" ;
+    bsv:population 4808 ;
+    bsv:population65plus 798 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965103> a bsv:MeshCell ;
+    dcterms:identifier "533965103" ;
+    bsv:population 3283 ;
+    bsv:population65plus 626 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965104> a bsv:MeshCell ;
+    dcterms:identifier "533965104" ;
+    bsv:population 4163 ;
+    bsv:population65plus 712 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965112> a bsv:MeshCell ;
+    dcterms:identifier "533965112" ;
+    bsv:population 6452 ;
+    bsv:population65plus 828 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965131> a bsv:MeshCell ;
+    dcterms:identifier "533965131" ;
+    bsv:population 4039 ;
+    bsv:population65plus 596 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965133> a bsv:MeshCell ;
+    dcterms:identifier "533965133" ;
+    bsv:population 4252 ;
+    bsv:population65plus 620 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965134> a bsv:MeshCell ;
+    dcterms:identifier "533965134" ;
+    bsv:population 4258 ;
+    bsv:population65plus 708 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965153> a bsv:MeshCell ;
+    dcterms:identifier "533965153" ;
+    bsv:population 2001 ;
+    bsv:population65plus 615 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965154> a bsv:MeshCell ;
+    dcterms:identifier "533965154" ;
+    bsv:population 2027 ;
+    bsv:population65plus 608 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965201> a bsv:MeshCell ;
+    dcterms:identifier "533965201" ;
+    bsv:population 3188 ;
+    bsv:population65plus 782 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965202> a bsv:MeshCell ;
+    dcterms:identifier "533965202" ;
+    bsv:population 2927 ;
+    bsv:population65plus 525 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965204> a bsv:MeshCell ;
+    dcterms:identifier "533965204" ;
+    bsv:population 3359 ;
+    bsv:population65plus 694 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965232> a bsv:MeshCell ;
+    dcterms:identifier "533965232" ;
+    bsv:population 4071 ;
+    bsv:population65plus 831 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965241> a bsv:MeshCell ;
+    dcterms:identifier "533965241" ;
+    bsv:population 3267 ;
+    bsv:population65plus 668 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965242> a bsv:MeshCell ;
+    dcterms:identifier "533965242" ;
+    bsv:population 2567 ;
+    bsv:population65plus 671 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965252> a bsv:MeshCell ;
+    dcterms:identifier "533965252" ;
+    bsv:population 2950 ;
+    bsv:population65plus 577 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965253> a bsv:MeshCell ;
+    dcterms:identifier "533965253" ;
+    bsv:population 2308 ;
+    bsv:population65plus 421 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965254> a bsv:MeshCell ;
+    dcterms:identifier "533965254" ;
+    bsv:population 3023 ;
+    bsv:population65plus 745 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965351> a bsv:MeshCell ;
+    dcterms:identifier "533965351" ;
+    bsv:population 2061 ;
+    bsv:population65plus 586 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965753> a bsv:MeshCell ;
+    dcterms:identifier "533965753" ;
+    bsv:population 157 ;
+    bsv:population65plus 63 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965844> a bsv:MeshCell ;
+    dcterms:identifier "533965844" ;
+    bsv:population 801 ;
+    bsv:population65plus 378 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965851> a bsv:MeshCell ;
+    dcterms:identifier "533965851" ;
+    bsv:population 495 ;
+    bsv:population65plus 232 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965853> a bsv:MeshCell ;
+    dcterms:identifier "533965853" ;
+    bsv:population 640 ;
+    bsv:population65plus 554 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965854> a bsv:MeshCell ;
+    dcterms:identifier "533965854" ;
+    bsv:population 30 ;
+    bsv:population65plus 11 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965863> a bsv:MeshCell ;
+    dcterms:identifier "533965863" ;
+    bsv:population 306 ;
+    bsv:population65plus 122 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965934> a bsv:MeshCell ;
+    dcterms:identifier "533965934" ;
+    bsv:population 614 ;
+    bsv:population65plus 244 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965942> a bsv:MeshCell ;
+    dcterms:identifier "533965942" ;
+    bsv:population 519 ;
+    bsv:population65plus 241 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965943> a bsv:MeshCell ;
+    dcterms:identifier "533965943" ;
+    bsv:population 148 ;
+    bsv:population65plus 44 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965944> a bsv:MeshCell ;
+    dcterms:identifier "533965944" ;
+    bsv:population 120 ;
+    bsv:population65plus 33 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965952> a bsv:MeshCell ;
+    dcterms:identifier "533965952" ;
+    bsv:population 366 ;
+    bsv:population65plus 83 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974044> a bsv:MeshCell ;
+    dcterms:identifier "533974044" ;
+    bsv:population 772 ;
+    bsv:population65plus 430 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974051> a bsv:MeshCell ;
+    dcterms:identifier "533974051" ;
+    bsv:population 2700 ;
+    bsv:population65plus 632 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974053> a bsv:MeshCell ;
+    dcterms:identifier "533974053" ;
+    bsv:population 2186 ;
+    bsv:population65plus 792 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974054> a bsv:MeshCell ;
+    dcterms:identifier "533974054" ;
+    bsv:population 1845 ;
+    bsv:population65plus 433 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974063> a bsv:MeshCell ;
+    dcterms:identifier "533974063" ;
+    bsv:population 1301 ;
+    bsv:population65plus 232 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974091> a bsv:MeshCell ;
+    dcterms:identifier "533974091" ;
+    bsv:population 2580 ;
+    bsv:population65plus 595 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974092> a bsv:MeshCell ;
+    dcterms:identifier "533974092" ;
+    bsv:population 2591 ;
+    bsv:population65plus 528 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974093> a bsv:MeshCell ;
+    dcterms:identifier "533974093" ;
+    bsv:population 2590 ;
+    bsv:population65plus 566 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974094> a bsv:MeshCell ;
+    dcterms:identifier "533974094" ;
+    bsv:population 3586 ;
+    bsv:population65plus 947 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974161> a bsv:MeshCell ;
+    dcterms:identifier "533974161" ;
+    bsv:population 1234 ;
+    bsv:population65plus 98 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974182> a bsv:MeshCell ;
+    dcterms:identifier "533974182" ;
+    bsv:population 3179 ;
+    bsv:population65plus 650 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974183> a bsv:MeshCell ;
+    dcterms:identifier "533974183" ;
+    bsv:population 3549 ;
+    bsv:population65plus 749 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974191> a bsv:MeshCell ;
+    dcterms:identifier "533974191" ;
+    bsv:population 3072 ;
+    bsv:population65plus 498 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974194> a bsv:MeshCell ;
+    dcterms:identifier "533974194" ;
+    bsv:population 889 ;
+    bsv:population65plus 123 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974283> a bsv:MeshCell ;
+    dcterms:identifier "533974283" ;
+    bsv:population 2466 ;
+    bsv:population65plus 505 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974284> a bsv:MeshCell ;
+    dcterms:identifier "533974284" ;
+    bsv:population 3688 ;
+    bsv:population65plus 580 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974292> a bsv:MeshCell ;
+    dcterms:identifier "533974292" ;
+    bsv:population 5076 ;
+    bsv:population65plus 810 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974293> a bsv:MeshCell ;
+    dcterms:identifier "533974293" ;
+    bsv:population 2330 ;
+    bsv:population65plus 377 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974391> a bsv:MeshCell ;
+    dcterms:identifier "533974391" ;
+    bsv:population 2553 ;
+    bsv:population65plus 629 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533974392> a bsv:MeshCell ;
+    dcterms:identifier "533974392" ;
+    bsv:population 2268 ;
+    bsv:population65plus 517 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975023> a bsv:MeshCell ;
+    dcterms:identifier "533975023" ;
+    bsv:population 1787 ;
+    bsv:population65plus 391 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975032> a bsv:MeshCell ;
+    dcterms:identifier "533975032" ;
+    bsv:population 1328 ;
+    bsv:population65plus 398 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975034> a bsv:MeshCell ;
+    dcterms:identifier "533975034" ;
+    bsv:population 2003 ;
+    bsv:population65plus 545 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975043> a bsv:MeshCell ;
+    dcterms:identifier "533975043" ;
+    bsv:population 243 ;
+    bsv:population65plus 88 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975101> a bsv:MeshCell ;
+    dcterms:identifier "533975101" ;
+    bsv:population 2753 ;
+    bsv:population65plus 706 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975103> a bsv:MeshCell ;
+    dcterms:identifier "533975103" ;
+    bsv:population 3951 ;
+    bsv:population65plus 1049 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975104> a bsv:MeshCell ;
+    dcterms:identifier "533975104" ;
+    bsv:population 3015 ;
+    bsv:population65plus 483 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975121> a bsv:MeshCell ;
+    dcterms:identifier "533975121" ;
+    bsv:population 1421 ;
+    bsv:population65plus 436 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975122> a bsv:MeshCell ;
+    dcterms:identifier "533975122" ;
+    bsv:population 1977 ;
+    bsv:population65plus 407 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975123> a bsv:MeshCell ;
+    dcterms:identifier "533975123" ;
+    bsv:population 2163 ;
+    bsv:population65plus 642 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975131> a bsv:MeshCell ;
+    dcterms:identifier "533975131" ;
+    bsv:population 2146 ;
+    bsv:population65plus 571 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975132> a bsv:MeshCell ;
+    dcterms:identifier "533975132" ;
+    bsv:population 3892 ;
+    bsv:population65plus 1663 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975133> a bsv:MeshCell ;
+    dcterms:identifier "533975133" ;
+    bsv:population 2407 ;
+    bsv:population65plus 582 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975134> a bsv:MeshCell ;
+    dcterms:identifier "533975134" ;
+    bsv:population 2477 ;
+    bsv:population65plus 714 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975141> a bsv:MeshCell ;
+    dcterms:identifier "533975141" ;
+    bsv:population 1106 ;
+    bsv:population65plus 355 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975143> a bsv:MeshCell ;
+    dcterms:identifier "533975143" ;
+    bsv:population 1771 ;
+    bsv:population65plus 589 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975201> a bsv:MeshCell ;
+    dcterms:identifier "533975201" ;
+    bsv:population 4257 ;
+    bsv:population65plus 872 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975203> a bsv:MeshCell ;
+    dcterms:identifier "533975203" ;
+    bsv:population 2778 ;
+    bsv:population65plus 565 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975221> a bsv:MeshCell ;
+    dcterms:identifier "533975221" ;
+    bsv:population 2850 ;
+    bsv:population65plus 680 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975222> a bsv:MeshCell ;
+    dcterms:identifier "533975222" ;
+    bsv:population 2266 ;
+    bsv:population65plus 668 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975231> a bsv:MeshCell ;
+    dcterms:identifier "533975231" ;
+    bsv:population 1854 ;
+    bsv:population65plus 491 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975301> a bsv:MeshCell ;
+    dcterms:identifier "533975301" ;
+    bsv:population 2231 ;
+    bsv:population65plus 471 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975352> a bsv:MeshCell ;
+    dcterms:identifier "533975352" ;
+    bsv:population 2043 ;
+    bsv:population65plus 670 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975353> a bsv:MeshCell ;
+    dcterms:identifier "533975353" ;
+    bsv:population 1879 ;
+    bsv:population65plus 477 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975354> a bsv:MeshCell ;
+    dcterms:identifier "533975354" ;
+    bsv:population 1739 ;
+    bsv:population65plus 487 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975361> a bsv:MeshCell ;
+    dcterms:identifier "533975361" ;
+    bsv:population 1621 ;
+    bsv:population65plus 471 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975362> a bsv:MeshCell ;
+    dcterms:identifier "533975362" ;
+    bsv:population 1672 ;
+    bsv:population65plus 452 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975363> a bsv:MeshCell ;
+    dcterms:identifier "533975363" ;
+    bsv:population 1954 ;
+    bsv:population65plus 568 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975364> a bsv:MeshCell ;
+    dcterms:identifier "533975364" ;
+    bsv:population 1841 ;
+    bsv:population65plus 441 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975451> a bsv:MeshCell ;
+    dcterms:identifier "533975451" ;
+    bsv:population 2969 ;
+    bsv:population65plus 547 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975452> a bsv:MeshCell ;
+    dcterms:identifier "533975452" ;
+    bsv:population 1546 ;
+    bsv:population65plus 484 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975461> a bsv:MeshCell ;
+    dcterms:identifier "533975461" ;
+    bsv:population 1777 ;
+    bsv:population65plus 481 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975462> a bsv:MeshCell ;
+    dcterms:identifier "533975462" ;
+    bsv:population 734 ;
+    bsv:population65plus 193 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975463> a bsv:MeshCell ;
+    dcterms:identifier "533975463" ;
+    bsv:population 2442 ;
+    bsv:population65plus 963 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975464> a bsv:MeshCell ;
+    dcterms:identifier "533975464" ;
+    bsv:population 1928 ;
+    bsv:population65plus 750 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975471> a bsv:MeshCell ;
+    dcterms:identifier "533975471" ;
+    bsv:population 956 ;
+    bsv:population65plus 207 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975473> a bsv:MeshCell ;
+    dcterms:identifier "533975473" ;
+    bsv:population 982 ;
+    bsv:population65plus 178 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975474> a bsv:MeshCell ;
+    dcterms:identifier "533975474" ;
+    bsv:population 556 ;
+    bsv:population65plus 139 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975561> a bsv:MeshCell ;
+    dcterms:identifier "533975561" ;
+    bsv:population 1630 ;
+    bsv:population65plus 422 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975562> a bsv:MeshCell ;
+    dcterms:identifier "533975562" ;
+    bsv:population 1732 ;
+    bsv:population65plus 701 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975564> a bsv:MeshCell ;
+    dcterms:identifier "533975564" ;
+    bsv:population 2085 ;
+    bsv:population65plus 753 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975571> a bsv:MeshCell ;
+    dcterms:identifier "533975571" ;
+    bsv:population 1604 ;
+    bsv:population65plus 618 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975572> a bsv:MeshCell ;
+    dcterms:identifier "533975572" ;
+    bsv:population 1667 ;
+    bsv:population65plus 448 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975573> a bsv:MeshCell ;
+    dcterms:identifier "533975573" ;
+    bsv:population 1282 ;
+    bsv:population65plus 373 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975662> a bsv:MeshCell ;
+    dcterms:identifier "533975662" ;
+    bsv:population 2509 ;
+    bsv:population65plus 1132 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975671> a bsv:MeshCell ;
+    dcterms:identifier "533975671" ;
+    bsv:population 807 ;
+    bsv:population65plus 306 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975674> a bsv:MeshCell ;
+    dcterms:identifier "533975674" ;
+    bsv:population 875 ;
+    bsv:population65plus 334 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975762> a bsv:MeshCell ;
+    dcterms:identifier "533975762" ;
+    bsv:population 169 ;
+    bsv:population65plus 56 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975771> a bsv:MeshCell ;
+    dcterms:identifier "533975771" ;
+    bsv:population 299 ;
+    bsv:population65plus 109 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975772> a bsv:MeshCell ;
+    dcterms:identifier "533975772" ;
+    bsv:population 880 ;
+    bsv:population65plus 381 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975773> a bsv:MeshCell ;
+    dcterms:identifier "533975773" ;
+    bsv:population 129 ;
+    bsv:population65plus 37 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975774> a bsv:MeshCell ;
+    dcterms:identifier "533975774" ;
+    bsv:population 999 ;
+    bsv:population65plus 444 .
+
