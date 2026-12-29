@@ -8,7 +8,7 @@
 <link rel="alternate" type="text/turtle" href="data/all.ttl">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <style>
-:root{--ink:#17324a;--sub:#5b6b78;--line:#d5dde3;--bg:#f6f8f9;--card:#fff;--unk:#d1495b;--no:#edae49;--yes:#00798c;--focus:#0b63ce}
+:root{--ink:#17324a;--sub:#5b6b78;--line:#d5dde3;--bg:#f6f8f9;--card:#fff;--unk:#d1495b;--nostop:#8c2f3f;--no:#edae49;--yes:#00798c;--focus:#0b63ce}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Hiragino Sans","Noto Sans JP",system-ui,sans-serif}
 main,header{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -50,9 +50,10 @@ footer{max-width:1080px;margin:56px auto 0;padding:18px 20px 40px;border-top:1px
 <header>
 <h1>バス停の屋根「分からない」LOD</h1>
 <p>さいたま市の区コミュニティバス400のりばについて、時刻表から出した待ち時間、OpenStreetMapの屋根の記録、周りに住む65歳以上の人数を1つのグラフにつないだデータです。</p>
-<p>400のうち223は、屋根があるかどうか分かりません。しかも区で大きく偏っていて、岩槻区は97%、南区は0%です。岩槻区は平均待ちの中央値も45.7分で6区の中で一番長く、最初に歩いて確かめる場所の候補です。</p>
+<p>400のうち223は、屋根があるかどうか分かりません。しかも区で大きく偏っていて、岩槻区は97%、南区は0%です。岩槻区では、停留所の点そのものが地図にないのりばが77のうち68あります。岩槻区は平均待ちの中央値も45.7分で6区の中で一番長く、最初に歩いて確かめる場所の候補です。</p>
+<p>10月29日と12月28日の2回数えましたが、2か月で400のりばの記録は1件も変わっていませんでした。</p>
 <div class="bars" id="bars" aria-label="区ごとの屋根の記録"></div>
-<div class="key"><span style="--c:var(--unk)">分からない（記録なし・地図に停留所なし）</span><span style="--c:var(--no)">屋根なしと記録</span><span style="--c:var(--yes)">屋根ありと記録</span></div>
+<div class="key"><span style="--c:var(--nostop)">分からない：停留所が地図にない</span><span style="--c:var(--unk)">分からない：停留所はあるが記録なし</span><span style="--c:var(--no)">屋根なしと記録</span><span style="--c:var(--yes)">屋根ありと記録</span></div>
 </header>
 <main>
 <h2>地図で見る</h2>
@@ -69,24 +70,26 @@ footer{max-width:1080px;margin:56px auto 0;padding:18px 20px 40px;border-top:1px
 <h2>データを使う</h2>
 <ul>
 <li><a href="data/all.ttl">data/all.ttl</a>（全部入りのTurtle）。区ごとのファイルは <a href="data/iwatsuki.ttl">岩槻</a>・<a href="data/minuma.ttl">見沼</a>・<a href="data/nishi.ttl">西</a>・<a href="data/sakura.ttl">桜</a>・<a href="data/kita.ttl">北</a>・<a href="data/minami.ttl">南</a></li>
+<li><a href="data/survey.csv">data/survey.csv</a>（分からない223のりばの確認用の表。印刷して書き込めます）</li>
+<li><a href="data/routes.ttl">data/routes.ttl</a>（路線）、<a href="data/snapshots.ttl">data/snapshots.ttl</a>（時点ごとの集計）</li>
 <li><a href="vocab.ttl">vocab.ttl</a>（語彙）、<a href="data/dataset.ttl">data/dataset.ttl</a>（出どころとライセンス）、<a href="shapes.ttl">shapes.ttl</a>（SHACLの検査）</li>
 <li>のりばのURIは <code>data/iwatsuki.ttl#s17_1</code> の形で、開くとその区のTurtleが返ります</li>
-<li>つなぎ先は、統計LODの標準地域コード、Wikidataの区、OpenStreetMapの点、GTFS語彙です</li>
+<li>つなぎ先は、統計LODの標準地域コード、Wikidataの区、OpenStreetMapの点、GTFS語彙、路線です</li>
 </ul>
 <h2>読むときの注意</h2>
 <ul>
-<li>待ち時間は、9〜16時に時刻を見ずに来た人の平均です。1日5本以下ののりばでは時刻を調べて来る人が多く、実際の待ちはこれより短くなります</li>
+<li>待ち時間は、9〜16時に時刻を見ずに来た人の平均です。時刻を調べて来る人の待ちはこれより短いので、1日5本以下ののりばは「先に確かめたい」の一覧から外しました。計算は2026年11月11日（水）の時刻表です</li>
 <li>「停留所が地図にない」は、30m以内にOpenStreetMapの停留所が見つからないという意味です。現地に停留所や屋根がないという意味ではありません</li>
-<li>「分からない」のりば全体の待ちは、分かるのりばより長く出ます。これは待ちの長い岩槻区が多く入るためで、同じ区の中で比べると差はほとんどありません</li>
+<li>「分からない」のりば全体の待ちは、分かるのりばより長く出ます。待ちの長い岩槻区が多く入るためです。岩槻・見沼・西では記録のあるのりばが2〜4しかなく、区の中での比較はできません</li>
 <li>のりばとOpenStreetMapの点は距離だけで対応させています。向かい合う2つののりばが同じ点に当たったものが8組あります</li>
-<li>OpenStreetMapと時刻表は2026年10月29日に取得したものです。現地での確認はまだしていません</li>
+<li>OpenStreetMapは2026年12月28日、時刻表は12月29日に取得したものです。現地での確認はまだしていません</li>
 </ul>
 </main>
 <footer>データ：ODbL 1.0。出典：さいたま市 区コミュニティバスGTFS-JP（CC BY 4.0）、© OpenStreetMap contributors（ODbL）、総務省統計局 2020年国勢調査 地域メッシュ統計（加工して作成）。コード：MIT。作成：黒崎耕太郎。<a href="https://github.com/vpgkotaro-jpg/busstop-shelter-lod">GitHub</a></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const KIND={recordYes:'yes',recordNo:'no',recordMissing:'unk',recordNoStop:'unk'};
+const KIND={recordYes:'yes',recordNo:'no',recordMissing:'unk',recordNoStop:'nostop'}, UNK=k=>k==='unk'||k==='nostop';
 const JA={recordYes:'あると記録',recordNo:'ないと記録',recordMissing:'停留所はあるが記録なし',recordNoStop:'停留所が地図にない'};
 const css=getComputedStyle(document.documentElement), col=k=>css.getPropertyValue('--'+k).trim();
 let D=[], ward='';
@@ -98,10 +101,10 @@ function show(d){
   <p><a href="https://www.openstreetmap.org/edit#map=20/${d.lat}/${d.lon}">現地を見た人がOpenStreetMapに書き足す</a></p><button class="run" id="back">一覧に戻る</button>`;
   $('back').onclick=list;
 }
-const pick=()=>D.filter(d=>(!ward||d.ward===ward)&&(!$('unk').checked||KIND[d.shelter]==='unk'));
+const pick=()=>D.filter(d=>(!ward||d.ward===ward)&&(!$('unk').checked||UNK(KIND[d.shelter])));
 function list(){
-  const t=pick().filter(d=>d.score>0).slice(0,30);
-  $('side').innerHTML=`<h3>先に確かめたいのりば${ward?'（'+ward+'）':''}</h3><p>平均待ち×65歳以上の人数の順</p><ol>${t.map(d=>`<li><button data-u="${d.uri}">${esc(d.name)}　${Math.round(d.wait)}分・${d.p65}人</button></li>`).join('')}</ol>`;
+  const t=pick().filter(d=>d.score>0&&d.perDay>5&&UNK(KIND[d.shelter])).slice(0,30);
+  $('side').innerHTML=`<h3>先に確かめたいのりば${ward?'（'+ward+'）':''}</h3><p>屋根が分からず1日6本以上あるのりば。平均待ち×65歳以上の人数の順</p><ol>${t.map(d=>`<li><button data-u="${d.uri}">${esc(d.name)}　${Math.round(d.wait)}分・${d.p65}人</button></li>`).join('')}</ol>`;
   $('side').querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>{const d=D.find(x=>x.uri===b.dataset.u);map.setView([d.lat,d.lon],16);show(d)});
 }
 function draw(fit){
@@ -110,8 +113,8 @@ function draw(fit){
   if(fit&&p.length)map.fitBounds(p.map(d=>[d.lat,d.lon]),{padding:[20,20]}); list();
 }
 function bars(){
-  const w=[...new Set(D.map(d=>d.ward))].map(k=>{const a=D.filter(d=>d.ward===k),n=x=>a.filter(d=>KIND[d.shelter]===x).length;return{k,t:a.length,unk:n('unk'),no:n('no'),yes:n('yes')}}).sort((a,b)=>b.unk/b.t-a.unk/a.t);
-  $('bars').innerHTML=w.map(x=>`<button class="bar" data-w="${x.k}" aria-pressed="false"><span>${x.k}</span><span class="trk">${['unk','no','yes'].map(k=>`<i style="width:${100*x[k]/x.t}%;background:var(--${k})"></i>`).join('')}</span><b>分からない ${Math.round(100*x.unk/x.t)}%</b></button>`).join('');
+  const w=[...new Set(D.map(d=>d.ward))].map(k=>{const a=D.filter(d=>d.ward===k),n=x=>a.filter(d=>KIND[d.shelter]===x).length;return{k,t:a.length,nostop:n('nostop'),rec:n('unk'),unk:n('unk')+n('nostop'),no:n('no'),yes:n('yes')}}).sort((a,b)=>b.unk/b.t-a.unk/a.t);
+  $('bars').innerHTML=w.map(x=>`<button class="bar" data-w="${x.k}" aria-pressed="false"><span>${x.k}</span><span class="trk">${[['nostop','nostop'],['rec','unk'],['no','no'],['yes','yes']].map(([k,c])=>`<i style="width:${100*x[k]/x.t}%;background:var(--${c})"></i>`).join('')}</span><b>分からない ${Math.round(100*x.unk/x.t)}%</b></button>`).join('');
   $('bars').querySelectorAll('button').forEach(b=>b.onclick=()=>{ward=ward===b.dataset.w?'':b.dataset.w;$('bars').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.w===ward));draw(true)});
 }
 fetch('data/stops.json').then(r=>r.json()).then(j=>{D=j;bars();draw(true)});
@@ -121,7 +124,7 @@ let store;
 const loadStore=()=>store||(store=(async()=>{
   const ox=await import('https://cdn.jsdelivr.net/npm/oxigraph@0.4/web.js'); await ox.default();
   const st=new ox.Store();
-  for(const u of ['data/all.ttl','vocab.ttl']) st.load(await(await fetch(u)).text(),{format:'text/turtle',base_iri:new URL(u,'https://vpgkotaro-jpg.github.io/busstop-shelter-lod/').href});
+  for(const u of ['data/all.ttl','data/snapshots.ttl','vocab.ttl']) st.load(await(await fetch(u)).text(),{format:'text/turtle',base_iri:new URL(u,'https://vpgkotaro-jpg.github.io/busstop-shelter-lod/').href});
   return st;
 })().catch(e=>{store=null;throw e}));
 const setQ=async f=>{$('q').value=await(await fetch('queries/'+f)).text()};

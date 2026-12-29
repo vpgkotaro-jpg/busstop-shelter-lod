@@ -1,0 +1,7 @@
+# 時点ごとの、分からないのりばの数
+PREFIX bsv: <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?時点 (SUM(?n) AS ?のりば) (SUM(?u) AS ?分からない) WHERE {
+  ?x a bsv:WardSnapshot ; prov:atTime ?時点 ; bsv:platformCount ?n ; bsv:unknownCount ?u .
+} GROUP BY ?時点 ORDER BY ?時点

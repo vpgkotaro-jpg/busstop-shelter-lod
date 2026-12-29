@@ -1,0 +1,9 @@
+# 片方ののりばだけ記録がある停留所（向かい側を見れば埋まる）
+PREFIX bsv: <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?停留所 ?区 ?記録なしののりば WHERE {
+  ?p a bsv:StopPlace ; rdfs:label ?停留所 ; bsv:ward/rdfs:label ?区 .
+  ?a bsv:stopPlace ?p ; bsv:shelterRecord ?ka . FILTER(?ka IN (bsv:recordYes, bsv:recordNo))
+  ?記録なしののりば bsv:stopPlace ?p ; bsv:shelterRecord ?kb . FILTER(?kb IN (bsv:recordMissing, bsv:recordNoStop))
+} ORDER BY ?区 ?停留所

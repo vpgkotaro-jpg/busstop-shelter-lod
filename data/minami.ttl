@@ -24,7 +24,9 @@
     bsv:matchedNode osmn:8120364681 ;
     bsv:meanWaitDaytime 29.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965024> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p10> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s10_2> a gtfs:Stop,
@@ -43,7 +45,9 @@
     bsv:matchedNode osmn:8120364680 ;
     bsv:meanWaitDaytime 28.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965024> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p10> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s11_1> a gtfs:Stop,
@@ -62,7 +66,9 @@
     bsv:matchedNode osmn:13240817565 ;
     bsv:meanWaitDaytime 29.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965031> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p11> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s11_2> a gtfs:Stop,
@@ -81,7 +87,9 @@
     bsv:matchedNode osmn:13240817566 ;
     bsv:meanWaitDaytime 28.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965033> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p11> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s12_1> a gtfs:Stop,
@@ -102,7 +110,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965033> ;
     bsv:priorityRank 51 ;
     bsv:priorityScore 26012 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p12> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s12_2> a gtfs:Stop,
@@ -123,7 +133,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965033> ;
     bsv:priorityRank 64 ;
     bsv:priorityScore 24840 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p12> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s13_1> a gtfs:Stop,
@@ -144,7 +156,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965131> ;
     bsv:priorityRank 191 ;
     bsv:priorityScore 17796 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p13> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s13_2> a gtfs:Stop,
@@ -165,7 +179,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965131> ;
     bsv:priorityRank 201 ;
     bsv:priorityScore 16881 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p13> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s14_0> a gtfs:Stop,
@@ -186,7 +202,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965134> ;
     bsv:priorityRank 215 ;
     bsv:priorityScore 16255 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p14> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s15_1> a gtfs:Stop,
@@ -207,7 +225,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965133> ;
     bsv:priorityRank 186 ;
     bsv:priorityScore 17922 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p15> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s15_2> a gtfs:Stop,
@@ -228,7 +248,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965133> ;
     bsv:priorityRank 187 ;
     bsv:priorityScore 17922 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p15> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s16_1> a gtfs:Stop,
@@ -249,7 +271,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965232> ;
     bsv:priorityRank 78 ;
     bsv:priorityScore 24022 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p16> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s16_2> a gtfs:Stop,
@@ -270,7 +294,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965232> ;
     bsv:priorityRank 77 ;
     bsv:priorityScore 24107 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p16> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s17_1> a gtfs:Stop,
@@ -291,7 +317,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965232> ;
     bsv:priorityRank 79 ;
     bsv:priorityScore 23941 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p17> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s17_2> a gtfs:Stop,
@@ -312,7 +340,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965134> ;
     bsv:priorityRank 134 ;
     bsv:priorityScore 20615 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p17> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s18_1> a gtfs:Stop,
@@ -333,7 +363,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965232> ;
     bsv:priorityRank 80 ;
     bsv:priorityScore 23864 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p18> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s18_2> a gtfs:Stop,
@@ -354,7 +386,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965232> ;
     bsv:priorityRank 70 ;
     bsv:priorityScore 24289 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p18> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s19_1> a gtfs:Stop,
@@ -375,7 +409,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965241> ;
     bsv:priorityRank 159 ;
     bsv:priorityScore 19124 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p19> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s19_2> a gtfs:Stop,
@@ -396,7 +432,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965241> ;
     bsv:priorityRank 156 ;
     bsv:priorityScore 19603 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p19> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s1_0> a gtfs:Stop,
@@ -415,7 +453,9 @@
     bsv:matchedNode osmn:13238377666 ;
     bsv:meanWaitDaytime 28.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965112> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p1> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s20_1> a gtfs:Stop,
@@ -436,7 +476,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965241> ;
     bsv:priorityRank 161 ;
     bsv:priorityScore 19068 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p20> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s20_2> a gtfs:Stop,
@@ -457,7 +499,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965241> ;
     bsv:priorityRank 152 ;
     bsv:priorityScore 19684 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p20> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s21_1> a gtfs:Stop,
@@ -478,7 +522,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965242> ;
     bsv:priorityRank 160 ;
     bsv:priorityScore 19101 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p21> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s21_2> a gtfs:Stop,
@@ -499,7 +545,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965242> ;
     bsv:priorityRank 149 ;
     bsv:priorityScore 19857 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p21> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s22_1> a gtfs:Stop,
@@ -520,7 +568,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965242> ;
     bsv:priorityRank 162 ;
     bsv:priorityScore 19052 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p22> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s22_2> a gtfs:Stop,
@@ -541,7 +591,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965242> ;
     bsv:priorityRank 146 ;
     bsv:priorityScore 19945 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p22> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s23_1> a gtfs:Stop,
@@ -560,7 +612,9 @@
     bsv:matchedNode osmn:13244687203 ;
     bsv:meanWaitDaytime 28.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965242> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p23> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s23_2> a gtfs:Stop,
@@ -581,7 +635,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965242> ;
     bsv:priorityRank 143 ;
     bsv:priorityScore 20036 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p23> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s24_1> a gtfs:Stop,
@@ -602,7 +658,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965153> ;
     bsv:priorityRank 195 ;
     bsv:priorityScore 17343 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p24> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s24_2> a gtfs:Stop,
@@ -621,7 +679,9 @@
     bsv:matchedNode osmn:13244687211 ;
     bsv:meanWaitDaytime 29.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965153> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p24> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s25_1> a gtfs:Stop,
@@ -642,7 +702,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965153> ;
     bsv:priorityRank 196 ;
     bsv:priorityScore 17309 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p25> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s25_2> a gtfs:Stop,
@@ -663,7 +725,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965154> ;
     bsv:priorityRank 183 ;
     bsv:priorityScore 18072 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p25> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s26_1> a gtfs:Stop,
@@ -684,7 +748,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965252> ;
     bsv:priorityRank 217 ;
     bsv:priorityScore 16211 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p26> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s26_2> a gtfs:Stop,
@@ -705,7 +771,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965252> ;
     bsv:priorityRank 199 ;
     bsv:priorityScore 17075 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p26> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s27_1> a gtfs:Stop,
@@ -726,7 +794,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965254> ;
     bsv:priorityRank 131 ;
     bsv:priorityScore 20897 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p27> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s27_2> a gtfs:Stop,
@@ -747,7 +817,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965254> ;
     bsv:priorityRank 104 ;
     bsv:priorityScore 21953 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p27> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s28_1> a gtfs:Stop,
@@ -768,7 +840,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965253> ;
     bsv:priorityRank 278 ;
     bsv:priorityScore 11792 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p28> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s28_2> a gtfs:Stop,
@@ -789,7 +863,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965253> ;
     bsv:priorityRank 268 ;
     bsv:priorityScore 12354 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p28> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s29_0> a gtfs:Stop,
@@ -808,7 +884,9 @@
     bsv:matchedNode osmn:13246728286 ;
     bsv:meanWaitDaytime 29.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965351> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p29> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s2_1> a gtfs:Stop,
@@ -829,7 +907,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965112> ;
     bsv:priorityRank 81 ;
     bsv:priorityScore 23570 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p2> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s2_2> a gtfs:Stop,
@@ -850,7 +930,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965112> ;
     bsv:priorityRank 84 ;
     bsv:priorityScore 23083 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p2> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s3_1> a gtfs:Stop,
@@ -871,7 +953,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965014> ;
     bsv:priorityRank 346 ;
     bsv:priorityScore 5024 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p3> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s3_2> a gtfs:Stop,
@@ -892,7 +976,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965014> ;
     bsv:priorityRank 347 ;
     bsv:priorityScore 4910 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p3> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s4_1> a gtfs:Stop,
@@ -913,7 +999,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965012> ;
     bsv:priorityRank 140 ;
     bsv:priorityScore 20155 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p4> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s4_2> a gtfs:Stop,
@@ -934,7 +1022,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965012> ;
     bsv:priorityRank 155 ;
     bsv:priorityScore 19653 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p4> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s5_1> a gtfs:Stop,
@@ -955,7 +1045,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965012> ;
     bsv:priorityRank 138 ;
     bsv:priorityScore 20217 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p5> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s5_2> a gtfs:Stop,
@@ -976,7 +1068,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965012> ;
     bsv:priorityRank 154 ;
     bsv:priorityScore 19672 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p5> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s6_1> a gtfs:Stop,
@@ -997,7 +1091,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965012> ;
     bsv:priorityRank 137 ;
     bsv:priorityScore 20282 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p6> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s6_2> a gtfs:Stop,
@@ -1018,7 +1114,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965012> ;
     bsv:priorityRank 151 ;
     bsv:priorityScore 19694 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p6> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s7_1> a gtfs:Stop,
@@ -1039,7 +1137,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965023> ;
     bsv:priorityRank 204 ;
     bsv:priorityScore 16651 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p7> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s7_2> a gtfs:Stop,
@@ -1060,7 +1160,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965023> ;
     bsv:priorityRank 221 ;
     bsv:priorityScore 16133 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p7> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s8_1> a gtfs:Stop,
@@ -1081,7 +1183,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965023> ;
     bsv:priorityRank 203 ;
     bsv:priorityScore 16709 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p8> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s8_2> a gtfs:Stop,
@@ -1102,7 +1206,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965023> ;
     bsv:priorityRank 220 ;
     bsv:priorityScore 16157 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p8> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s9_1> a gtfs:Stop,
@@ -1121,7 +1227,9 @@
     bsv:matchedNode osmn:4108791697 ;
     bsv:meanWaitDaytime 29.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965024> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p9> ;
     bsv:ward sac:C11108 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#s9_2> a gtfs:Stop,
@@ -1140,6 +1248,124 @@
     bsv:matchedNode osmn:13240250765 ;
     bsv:meanWaitDaytime 28.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965024> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p9> ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p1> a bsv:StopPlace ;
+    rdfs:label "武蔵浦和駅西口（南区役所）"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p14> a bsv:StopPlace ;
+    rdfs:label "南浦和駅西口"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p29> a bsv:StopPlace ;
+    rdfs:label "明花"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p10> a bsv:StopPlace ;
+    rdfs:label "六辻"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p11> a bsv:StopPlace ;
+    rdfs:label "辻五反田"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p12> a bsv:StopPlace ;
+    rdfs:label "根岸橋"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p13> a bsv:StopPlace ;
+    rdfs:label "文化センター"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p15> a bsv:StopPlace ;
+    rdfs:label "南本町二丁目"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p16> a bsv:StopPlace ;
+    rdfs:label "大谷場小学校南"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p17> a bsv:StopPlace ;
+    rdfs:label "向原"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p18> a bsv:StopPlace ;
+    rdfs:label "南浦和二丁目"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p19> a bsv:StopPlace ;
+    rdfs:label "大谷場東小学校"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p2> a bsv:StopPlace ;
+    rdfs:label "ナリアガーデン"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p20> a bsv:StopPlace ;
+    rdfs:label "東台"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p21> a bsv:StopPlace ;
+    rdfs:label "太田窪五丁目"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p22> a bsv:StopPlace ;
+    rdfs:label "善前"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p23> a bsv:StopPlace ;
+    rdfs:label "二十三夜"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p24> a bsv:StopPlace ;
+    rdfs:label "円正寺"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p25> a bsv:StopPlace ;
+    rdfs:label "円正寺第一公園入口"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p26> a bsv:StopPlace ;
+    rdfs:label "柳崎三丁目"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p27> a bsv:StopPlace ;
+    rdfs:label "明花南"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p28> a bsv:StopPlace ;
+    rdfs:label "大谷口向"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p3> a bsv:StopPlace ;
+    rdfs:label "沼影市民プール"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p4> a bsv:StopPlace ;
+    rdfs:label "内谷六丁目"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p5> a bsv:StopPlace ;
+    rdfs:label "内谷中学校前"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p6> a bsv:StopPlace ;
+    rdfs:label "沼影南"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p7> a bsv:StopPlace ;
+    rdfs:label "白幡六丁目"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p8> a bsv:StopPlace ;
+    rdfs:label "白幡四丁目"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/minami.ttl#p9> a bsv:StopPlace ;
+    rdfs:label "根岸五丁目"@ja ;
     bsv:ward sac:C11108 .
 

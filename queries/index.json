@@ -18,5 +18,17 @@
  {
   "file": "5_mesh_many.rq",
   "title": "屋根の有無が分からないのりばが集まるメッシュ"
+ },
+ {
+  "file": "6_unknown_by_route.rq",
+  "title": "路線ごとの、分からないのりばの数"
+ },
+ {
+  "file": "7_half_known_places.rq",
+  "title": "片方ののりばだけ記録がある停留所"
+ },
+ {
+  "file": "8_change.rq",
+  "title": "時点ごとの、分からないのりばの数"
  }
 ]

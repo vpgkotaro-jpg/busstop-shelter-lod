@@ -1,0 +1,54 @@
+@prefix bsv: <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix gtfs: <http://vocab.gtfs.org/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sac: <http://data.e-stat.go.jp/lod/sac/> .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1> a gtfs:Route ;
+    rdfs:label "岩槻区コミュニティバス(ケーヨーデイツー東岩槻店前経由)"@ja ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-iwatsuki> ;
+    gtfs:longName "岩槻区コミュニティバス(ケーヨーデイツー東岩槻店前経由)"@ja ;
+    bsv:ward sac:C11110 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> a gtfs:Route ;
+    rdfs:label "岩槻区コミュニティバス(南平野団地経由)"@ja ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-iwatsuki> ;
+    gtfs:longName "岩槻区コミュニティバス(南平野団地経由)"@ja ;
+    bsv:ward sac:C11110 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#kita-1> a gtfs:Route ;
+    rdfs:label "北区コミュニティバス"@ja ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-kita> ;
+    gtfs:longName "北区コミュニティバス"@ja ;
+    bsv:ward sac:C11102 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minami-1> a gtfs:Route ;
+    rdfs:label "南区コミュニティバス"@ja ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-minami> ;
+    gtfs:longName "南区コミュニティバス"@ja ;
+    bsv:ward sac:C11108 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1> a gtfs:Route ;
+    rdfs:label "見沼区コミュニティバス(さぎ山記念公園ルート)"@ja ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-minuma> ;
+    gtfs:longName "見沼区コミュニティバス(さぎ山記念公園ルート)"@ja ;
+    bsv:ward sac:C11104 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> a gtfs:Route ;
+    rdfs:label "見沼区コミュニティバス(沖郷会館ルート)"@ja ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-minuma> ;
+    gtfs:longName "見沼区コミュニティバス(沖郷会館ルート)"@ja ;
+    bsv:ward sac:C11104 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#nishi-1> a gtfs:Route ;
+    rdfs:label "西区コミュニティバス"@ja ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-nishi> ;
+    gtfs:longName "西区コミュニティバス"@ja ;
+    bsv:ward sac:C11101 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> a gtfs:Route ;
+    rdfs:label "桜区コミュニティバス"@ja ;
+    dcterms:source <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/dataset.ttl#gtfs-sakura> ;
+    gtfs:longName "桜区コミュニティバス"@ja ;
+    bsv:ward sac:C11106 .
+

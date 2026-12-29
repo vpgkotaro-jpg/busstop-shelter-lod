@@ -6,11 +6,23 @@
 
 ## 分かったこと
 
-- 屋根の有無が分からないのりばは400のうち223（停留所はあるが記録なし75、停留所が地図にない148）。
-- 分からない割合は、岩槻区97%、見沼区96%、西区94%、桜区15%、北区6%、南区0%。
-- 平均待ちの中央値が一番長いのは岩槻区の45.7分。分からない割合も一番高い。
-- 全体で比べると、分からないのりば（35.5分）は分かるのりば（28.9分）より待ちが長い。ただし岩槻区が多く入るためで、同じ区の中では差がほとんどない。記録がないことと待ちの長さに関係があるとは言えない。
-- 75のりばは、OpenStreetMapに点があるので `shelter` タグを1つ足せば埋まる。
+- 屋根の有無が分からないのりばは400のうち223（停留所の点はあるが屋根の記録なし75、停留所の点そのものが地図にない148）。
+- 分からない割合は、岩槻区97%、見沼区96%、西区94%、桜区15%、北区6%、南区0%。岩槻区の75のうち68は、停留所の点そのものがない。
+- 平日日中の平均待ちを区ごとに中央値で比べると、一番長いのは岩槻区の45.7分。分からない割合も一番高い。
+- 平均待ちの中央値は、分からないのりば35.5分、分かるのりば28.9分。これは待ちの長い区に「分からない」が多いため。区の中で比べようにも、岩槻・見沼・西では記録のあるのりばが2〜4しかなく、記録がないことと待ちの長さの関係はこのデータでは判断できない。
+- 75のりばは、OpenStreetMapに点がある。現地を見て `shelter` に yes か no を書けば「分からない」ではなくなる。
+- 2026年10月29日と12月28日のOpenStreetMapで同じ集計をした。その間に範囲内のバス停の点は16増えて4消えたが、分からないのりばは223のまま、400のりばの記録は1件も変わっていない（`data/snapshots.ttl`）。待っていて埋まるものではなさそうなので、確認用の表を作った。
+
+## OpenStreetMapだけで足りないのか
+
+屋根の記録だけならOpenStreetMapにある。ただ、記録がないところは何も返ってこないので、どこから見に行くかは決められない。
+
+| 知りたいこと | OpenStreetMap | 市のGTFS | 国勢調査 | このデータ |
+|---|---|---|---|---|
+| 屋根があるか | 記録があるところだけ | 載っていない | − | 4つの状態で全400件 |
+| 記録が抜けている公式ののりばはどれか | 分からない | のりばの一覧だけ | − | 223件 |
+| そこで何分待つか | − | 計算すれば出る | − | 計算済み |
+| 周りに65歳以上が何人いるか | − | − | メッシュごと | のりばから引ける |
 
 ## なぜLODにしたか
 
@@ -22,10 +34,14 @@ CSVでは、shelterが空のバス停と no のバス停を同じ「屋根なし
 | Wikidataの区 | 区のノードから `skos:exactMatch` |
 | OpenStreetMapの点 | `bsv:matchedNode`（近さだけの対応なので `owl:sameAs` にしない） |
 | GTFS語彙、schema.org | `rdf:type` |
+| 路線（GTFSのroutes） | `bsv:servedBy` |
+| 停留所（同じ名前ののりばのまとまり） | `bsv:stopPlace` |
 
 ## ファイル
 
-- `data/all.ttl` 全部（8,226トリプル）。`data/<区>.ttl` 区ごと。のりばのURIは `data/iwatsuki.ttl#s17_1` の形
+- `data/all.ttl` 全部（9,838トリプル）。`data/<区>.ttl` 区ごと。のりばのURIは `data/iwatsuki.ttl#s17_1` の形
+- `data/routes.ttl` 路線8本　`data/snapshots.ttl` 時点ごとの集計
+- `data/survey.csv` 分からない223のりばの確認用の表。見た日・屋根・ベンチの欄が空いている
 - `data/dataset.ttl` 出どころとライセンス（DCAT、PROV、VoID）
 - `vocab.ttl` 語彙　`shapes.ttl` SHACL　`queries/` SPARQLの例
 - `tools/` 作り直しと検査のスクリプト
@@ -34,28 +50,34 @@ CSVでは、shelterが空のバス停と no のバス停を同じ「屋根なし
 
 ```
 pip install rdflib pyshacl
-python tools/analyze.py <元データのフォルダ> data/result.csv
-python tools/build_lod.py data/result.csv <osmのstops.json> data
+python tools/fetch.py src                                   # 時刻表とOpenStreetMapを取る（10秒ほど）
+python tools/analyze.py src data/result.csv
+python tools/build_lod.py data/result.csv src/osm/stops.json data src/gtfs
 python tools/check.py .
 ```
 
-元データのフォルダには、`gtfs/`（GTFSデータリポジトリの6フィード）、`osm/stops.json`（Overpass APIの `highway=bus_stop`）、`mesh/`（e-Statの500mメッシュ）を置く。GTFS-JPがある市なら、フィード名と区の対応表を書き換えれば同じものを作れる。
+国勢調査のメッシュだけは手で置く（e-Statの表T001141、1次メッシュ5339を `src/mesh/tblT001141H5339.txt` に）。GTFS-JPがある市なら、フィード名と区の対応表を書き換えれば同じものを作れる。
 
 ## 使い道
 
-- 地元の人：`queries/4_add_tag_only.rq` の75のりばから、近所のものを見て `shelter` を書き足す。
+- 地元の人：`data/survey.csv` を印刷して近所ののりばを見て回り、OpenStreetMapに `shelter` を書き足す。点がすでにある75のりばは `queries/4_add_tag_only.rq` で出る。
 - 市や事業者：`queries/3_confirmed_no_shelter.rq` で、本数があり屋根もベンチもないと記録された場所を拾い、現地で確かめる。
+
+- 見に行く順は、平均待ち×500mメッシュの65歳以上人口。1日5本以下の17のりばは時刻を調べて来る人が多いと考え、SPARQLの例とページの一覧から外した（`bsv:priorityScore` は付けてある）。
 
 ## 更新
 
-版は `data/dataset.ttl` の `owl:versionInfo` とGitHubのリリースで管理する。今は1.0.0。作り直しの目安は、市のフィードが更新されたときと、OpenStreetMapの書き足しを反映するとき。のりばのURIはフィードのstop_idから作るので、作り直しても変わらない（市がstop_idを変えた場合を除く）。
+データや語彙を変えるたびに、GitHub ActionsがSHACLの検査と全部のSPARQLを回す（`.github/workflows/check.yml`）。間違いの報告はGitHubのIssueで受ける。
+
+版は `data/dataset.ttl` の `owl:versionInfo` とGitHubのリリースで管理する。今は1.1.0。作り直しの目安は、市のフィードが更新されたときと、OpenStreetMapの書き足しを反映するとき。のりばのURIはフィードのstop_idから作るので、作り直しても変わらない（市がstop_idを変えた場合を除く）。
 
 ## 限界
 
-- 待ち時間は9〜16時に時刻を見ずに来た人の平均。1日5本以下ののりばでは、実際の待ちはこれより短い。
+- 時刻表は2026年11月11日（水）の1日分で計算した。土日の本数とは違う。
+- 待ち時間は9〜16時に時刻を見ずに来た人の平均。時刻を調べて来る人の待ちはこれより短い。
 - 「停留所が地図にない」は30m以内に点が見つからないという意味で、現地に屋根がないという意味ではない。
 - 対応は距離だけ。向かい合うのりばが同じ点に当たったものが8組ある。
-- 元データは2026年10月29日取得。現地の確認はしていない。
+- OpenStreetMapは2026年12月28日、時刻表は12月29日に取得した（時刻表は10月29日のものと同じ中身）。現地の確認はしていない。
 
 ## ライセンスと出典
 

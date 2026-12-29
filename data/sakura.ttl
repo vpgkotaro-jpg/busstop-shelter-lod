@@ -26,7 +26,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964482> ;
     bsv:priorityRank 171 ;
     bsv:priorityScore 18598 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p10> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s10_2> a gtfs:Stop,
@@ -47,7 +49,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964482> ;
     bsv:priorityRank 174 ;
     bsv:priorityScore 18346 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p10> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s11_1> a gtfs:Stop,
@@ -68,7 +72,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964384> ;
     bsv:priorityRank 287 ;
     bsv:priorityScore 11059 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p11> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s11_2> a gtfs:Stop,
@@ -89,7 +95,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964384> ;
     bsv:priorityRank 289 ;
     bsv:priorityScore 10903 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p11> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s12_1> a gtfs:Stop,
@@ -110,7 +118,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964381> ;
     bsv:priorityRank 338 ;
     bsv:priorityScore 5488 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p12> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s12_2> a gtfs:Stop,
@@ -131,7 +141,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964381> ;
     bsv:priorityRank 341 ;
     bsv:priorityScore 5405 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p12> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s13_0> a gtfs:Stop,
@@ -152,7 +164,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964284> ;
     bsv:priorityRank 367 ;
     bsv:priorityScore 1787 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p13> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s14_1> a gtfs:Stop,
@@ -173,7 +187,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964284> ;
     bsv:priorityRank 366 ;
     bsv:priorityScore 2054 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p14> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s14_2> a gtfs:Stop,
@@ -194,7 +210,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964284> ;
     bsv:priorityRank 365 ;
     bsv:priorityScore 2071 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p14> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s15_1> a gtfs:Stop,
@@ -215,7 +233,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964293> ;
     bsv:priorityRank 111 ;
     bsv:priorityScore 21679 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p15> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s15_2> a gtfs:Stop,
@@ -236,7 +256,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964293> ;
     bsv:priorityRank 102 ;
     bsv:priorityScore 22054 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordMissing ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p15> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s16_1> a gtfs:Stop,
@@ -257,7 +279,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964293> ;
     bsv:priorityRank 113 ;
     bsv:priorityScore 21592 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordMissing ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p16> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s16_2> a gtfs:Stop,
@@ -278,7 +302,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964293> ;
     bsv:priorityRank 99 ;
     bsv:priorityScore 22156 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p16> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s17_1> a gtfs:Stop,
@@ -299,7 +325,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964293> ;
     bsv:priorityRank 114 ;
     bsv:priorityScore 21592 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p17> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s17_2> a gtfs:Stop,
@@ -320,7 +348,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964293> ;
     bsv:priorityRank 98 ;
     bsv:priorityScore 22260 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p17> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s18_1> a gtfs:Stop,
@@ -341,7 +371,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964291> ;
     bsv:priorityRank 352 ;
     bsv:priorityScore 3720 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p18> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s18_2> a gtfs:Stop,
@@ -362,7 +394,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964291> ;
     bsv:priorityRank 350 ;
     bsv:priorityScore 3850 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p18> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s19_1> a gtfs:Stop,
@@ -383,7 +417,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964291> ;
     bsv:priorityRank 353 ;
     bsv:priorityScore 3706 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p19> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s19_2> a gtfs:Stop,
@@ -404,7 +440,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964291> ;
     bsv:priorityRank 351 ;
     bsv:priorityScore 3832 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p19> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s1_0> a gtfs:Stop,
@@ -425,7 +463,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964574> ;
     bsv:priorityRank 364 ;
     bsv:priorityScore 2316 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordMissing ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p1> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s20_1> a gtfs:Stop,
@@ -446,7 +486,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964292> ;
     bsv:priorityRank 240 ;
     bsv:priorityScore 15195 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p20> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s20_2> a gtfs:Stop,
@@ -467,7 +509,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964292> ;
     bsv:priorityRank 236 ;
     bsv:priorityScore 15639 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p20> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s21_1> a gtfs:Stop,
@@ -488,7 +532,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964194> ;
     bsv:priorityRank 94 ;
     bsv:priorityScore 22493 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p21> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s21_2> a gtfs:Stop,
@@ -509,7 +555,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964194> ;
     bsv:priorityRank 83 ;
     bsv:priorityScore 23129 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p21> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s22_1> a gtfs:Stop,
@@ -530,7 +578,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964194> ;
     bsv:priorityRank 95 ;
     bsv:priorityScore 22415 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p22> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s22_2> a gtfs:Stop,
@@ -551,7 +601,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964194> ;
     bsv:priorityRank 85 ;
     bsv:priorityScore 23029 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p22> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s23_1> a gtfs:Stop,
@@ -570,7 +622,9 @@
     bsv:matchedNode osmn:13192555840 ;
     bsv:meanWaitDaytime 33.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965004> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p23> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s23_2> a gtfs:Stop,
@@ -591,7 +645,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965003> ;
     bsv:priorityRank 38 ;
     bsv:priorityScore 28273 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p23> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s24_1> a gtfs:Stop,
@@ -610,7 +666,9 @@
     bsv:matchedNode osmn:13192570156 ;
     bsv:meanWaitDaytime 32.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965102> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p24> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s24_2> a gtfs:Stop,
@@ -631,7 +689,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965102> ;
     bsv:priorityRank 40 ;
     bsv:priorityScore 26887 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p24> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s25_1> a gtfs:Stop,
@@ -652,7 +712,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965101> ;
     bsv:priorityRank 67 ;
     bsv:priorityScore 24740 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p25> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s25_2> a gtfs:Stop,
@@ -673,7 +735,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965101> ;
     bsv:priorityRank 60 ;
     bsv:priorityScore 25279 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p25> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s26_0> a gtfs:Stop,
@@ -692,7 +756,9 @@
     bsv:matchedNode osmn:13192570175 ;
     bsv:meanWaitDaytime 17.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965101> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p26> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s27_1> a gtfs:Stop,
@@ -713,7 +779,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965102> ;
     bsv:priorityRank 52 ;
     bsv:priorityScore 25975 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p27> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s27_2> a gtfs:Stop,
@@ -734,7 +802,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965102> ;
     bsv:priorityRank 46 ;
     bsv:priorityScore 26440 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p27> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s28_1> a gtfs:Stop,
@@ -755,7 +825,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965103> ;
     bsv:priorityRank 136 ;
     bsv:priorityScore 20336 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p28> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s28_2> a gtfs:Stop,
@@ -776,7 +848,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965104> ;
     bsv:priorityRank 82 ;
     bsv:priorityScore 23521 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p28> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s29_1> a gtfs:Stop,
@@ -795,7 +869,9 @@
     bsv:matchedNode osmn:2560425467 ;
     bsv:meanWaitDaytime 32.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965201> ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordYes ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p29> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s29_2> a gtfs:Stop,
@@ -816,7 +892,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965201> ;
     bsv:priorityRank 53 ;
     bsv:priorityScore 25761 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p29> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s2_1> a gtfs:Stop,
@@ -837,7 +915,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964672> ;
     bsv:priorityRank 336 ;
     bsv:priorityScore 5623 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p2> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s2_2> a gtfs:Stop,
@@ -858,7 +938,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964672> ;
     bsv:priorityRank 337 ;
     bsv:priorityScore 5577 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p2> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s30_1> a gtfs:Stop,
@@ -879,7 +961,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965201> ;
     bsv:priorityRank 59 ;
     bsv:priorityScore 25314 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p30> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s30_2> a gtfs:Stop,
@@ -900,7 +984,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965201> ;
     bsv:priorityRank 55 ;
     bsv:priorityScore 25692 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p30> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s31_1> a gtfs:Stop,
@@ -921,7 +1007,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965202> ;
     bsv:priorityRank 200 ;
     bsv:priorityScore 16969 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p31> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s31_2> a gtfs:Stop,
@@ -942,7 +1030,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965202> ;
     bsv:priorityRank 197 ;
     bsv:priorityScore 17205 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p31> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s32_1> a gtfs:Stop,
@@ -963,7 +1053,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965204> ;
     bsv:priorityRank 96 ;
     bsv:priorityScore 22400 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p32> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s32_2> a gtfs:Stop,
@@ -984,7 +1076,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965204> ;
     bsv:priorityRank 91 ;
     bsv:priorityScore 22689 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p32> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s33_0> a gtfs:Stop,
@@ -1005,7 +1099,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965202> ;
     bsv:priorityRank 198 ;
     bsv:priorityScore 17125 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p33> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s3_1> a gtfs:Stop,
@@ -1026,7 +1122,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964583> ;
     bsv:priorityRank 182 ;
     bsv:priorityScore 18090 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p3> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s3_2> a gtfs:Stop,
@@ -1047,7 +1145,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964583> ;
     bsv:priorityRank 185 ;
     bsv:priorityScore 17932 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p3> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s4_1> a gtfs:Stop,
@@ -1068,7 +1168,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964583> ;
     bsv:priorityRank 180 ;
     bsv:priorityScore 18136 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p4> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s4_2> a gtfs:Stop,
@@ -1089,7 +1191,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964583> ;
     bsv:priorityRank 184 ;
     bsv:priorityScore 17968 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordMissing ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p4> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s5_1> a gtfs:Stop,
@@ -1110,7 +1214,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964581> ;
     bsv:priorityRank 61 ;
     bsv:priorityScore 25267 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordMissing ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p5> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s5_2> a gtfs:Stop,
@@ -1131,7 +1237,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964581> ;
     bsv:priorityRank 63 ;
     bsv:priorityScore 25019 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p5> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s6_1> a gtfs:Stop,
@@ -1152,7 +1260,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964483> ;
     bsv:priorityRank 213 ;
     bsv:priorityScore 16287 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p6> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s6_2> a gtfs:Stop,
@@ -1173,7 +1283,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964483> ;
     bsv:priorityRank 223 ;
     bsv:priorityScore 16118 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordMissing ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p6> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s7_1> a gtfs:Stop,
@@ -1194,7 +1306,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964484> ;
     bsv:priorityRank 22 ;
     bsv:priorityScore 33133 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordMissing ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p7> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s7_2> a gtfs:Stop,
@@ -1215,7 +1329,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964484> ;
     bsv:priorityRank 25 ;
     bsv:priorityScore 32771 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p7> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s8_1> a gtfs:Stop,
@@ -1236,7 +1352,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964582> ;
     bsv:priorityRank 62 ;
     bsv:priorityScore 25159 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p8> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s8_2> a gtfs:Stop,
@@ -1257,7 +1375,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964484> ;
     bsv:priorityRank 24 ;
     bsv:priorityScore 32855 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordMissing ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p8> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s9_1> a gtfs:Stop,
@@ -1278,7 +1398,9 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964484> ;
     bsv:priorityRank 19 ;
     bsv:priorityScore 33455 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordNo ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p9> ;
     bsv:ward sac:C11106 .
 
 <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#s9_2> a gtfs:Stop,
@@ -1299,6 +1421,140 @@
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533964484> ;
     bsv:priorityRank 23 ;
     bsv:priorityScore 33036 ;
+    bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#sakura-1> ;
     bsv:shelterRecord bsv:recordMissing ;
+    bsv:stopPlace <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p9> ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p1> a bsv:StopPlace ;
+    rdfs:label "市民医療センター"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p13> a bsv:StopPlace ;
+    rdfs:label "桜区役所"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p26> a bsv:StopPlace ;
+    rdfs:label "西浦和駅"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p33> a bsv:StopPlace ;
+    rdfs:label "中浦和駅"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p10> a bsv:StopPlace ;
+    rdfs:label "上大久保"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p11> a bsv:StopPlace ;
+    rdfs:label "埼玉大学"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p12> a bsv:StopPlace ;
+    rdfs:label "埼大裏"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p14> a bsv:StopPlace ;
+    rdfs:label "十石田"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p15> a bsv:StopPlace ;
+    rdfs:label "道場"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p16> a bsv:StopPlace ;
+    rdfs:label "栄和"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p17> a bsv:StopPlace ;
+    rdfs:label "道場一丁目"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p18> a bsv:StopPlace ;
+    rdfs:label "町谷四丁目"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p19> a bsv:StopPlace ;
+    rdfs:label "桜田三丁目"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p2> a bsv:StopPlace ;
+    rdfs:label "市民医療センター入口"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p20> a bsv:StopPlace ;
+    rdfs:label "新開交番前"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p21> a bsv:StopPlace ;
+    rdfs:label "桜田二丁目"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p22> a bsv:StopPlace ;
+    rdfs:label "新開自治会館前"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p23> a bsv:StopPlace ;
+    rdfs:label "田島団地"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p24> a bsv:StopPlace ;
+    rdfs:label "団地中央"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p25> a bsv:StopPlace ;
+    rdfs:label "西浦和駅入口"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p27> a bsv:StopPlace ;
+    rdfs:label "田島南"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p28> a bsv:StopPlace ;
+    rdfs:label "田島"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p29> a bsv:StopPlace ;
+    rdfs:label "西堀"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p3> a bsv:StopPlace ;
+    rdfs:label "島根橋"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p30> a bsv:StopPlace ;
+    rdfs:label "浦和工業高校入口"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p31> a bsv:StopPlace ;
+    rdfs:label "西堀二丁目"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p32> a bsv:StopPlace ;
+    rdfs:label "中浦和駅北入口"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p4> a bsv:StopPlace ;
+    rdfs:label "白鍬"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p5> a bsv:StopPlace ;
+    rdfs:label "在家橋通り"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p6> a bsv:StopPlace ;
+    rdfs:label "西中"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p7> a bsv:StopPlace ;
+    rdfs:label "天王前"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p8> a bsv:StopPlace ;
+    rdfs:label "神田"@ja ;
+    bsv:ward sac:C11106 .
+
+<https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/sakura.ttl#p9> a bsv:StopPlace ;
+    rdfs:label "大久保団地西"@ja ;
     bsv:ward sac:C11106 .
 

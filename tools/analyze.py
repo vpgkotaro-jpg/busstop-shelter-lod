@@ -1,3 +1,9 @@
+"""Compute waiting times and match each platform to OpenStreetMap.
+
+usage: analyze.py source_dir result.csv [start_hour end_hour radius_m]
+source_dir: gtfs/ and osm/stops.json from fetch.py, and mesh/tblT001141H5339.txt from e-Stat
+census columns: T001141001 = total population, T001141019 = population aged 65 and over
+"""
 import csv, json, math, sys, os, statistics
 from collections import defaultdict
 base = sys.argv[1]; out = sys.argv[2]

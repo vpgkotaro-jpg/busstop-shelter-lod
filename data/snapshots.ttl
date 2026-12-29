@@ -1,0 +1,41 @@
+@base <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/snapshots.ttl> .
+@prefix bsv: <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sac: <http://data.e-stat.go.jp/lod/sac/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<#2026-10-29-C11102> a bsv:WardSnapshot ; bsv:ward sac:C11102 ; prov:atTime "2026-10-29T07:44:49Z"^^xsd:dateTime ;
+  bsv:platformCount 64 ; bsv:unknownCount 4 .
+
+<#2026-10-29-C11106> a bsv:WardSnapshot ; bsv:ward sac:C11106 ; prov:atTime "2026-10-29T07:44:49Z"^^xsd:dateTime ;
+  bsv:platformCount 62 ; bsv:unknownCount 9 .
+
+<#2026-10-29-C11104> a bsv:WardSnapshot ; bsv:ward sac:C11104 ; prov:atTime "2026-10-29T07:44:49Z"^^xsd:dateTime ;
+  bsv:platformCount 76 ; bsv:unknownCount 73 .
+
+<#2026-10-29-C11108> a bsv:WardSnapshot ; bsv:ward sac:C11108 ; prov:atTime "2026-10-29T07:44:49Z"^^xsd:dateTime ;
+  bsv:platformCount 55 ; bsv:unknownCount 0 .
+
+<#2026-10-29-C11110> a bsv:WardSnapshot ; bsv:ward sac:C11110 ; prov:atTime "2026-10-29T07:44:49Z"^^xsd:dateTime ;
+  bsv:platformCount 77 ; bsv:unknownCount 75 .
+
+<#2026-10-29-C11101> a bsv:WardSnapshot ; bsv:ward sac:C11101 ; prov:atTime "2026-10-29T07:44:49Z"^^xsd:dateTime ;
+  bsv:platformCount 66 ; bsv:unknownCount 62 .
+
+<#2026-12-28-C11102> a bsv:WardSnapshot ; bsv:ward sac:C11102 ; prov:atTime "2026-12-28T20:36:08Z"^^xsd:dateTime ;
+  bsv:platformCount 64 ; bsv:unknownCount 4 .
+
+<#2026-12-28-C11106> a bsv:WardSnapshot ; bsv:ward sac:C11106 ; prov:atTime "2026-12-28T20:36:08Z"^^xsd:dateTime ;
+  bsv:platformCount 62 ; bsv:unknownCount 9 .
+
+<#2026-12-28-C11104> a bsv:WardSnapshot ; bsv:ward sac:C11104 ; prov:atTime "2026-12-28T20:36:08Z"^^xsd:dateTime ;
+  bsv:platformCount 76 ; bsv:unknownCount 73 .
+
+<#2026-12-28-C11108> a bsv:WardSnapshot ; bsv:ward sac:C11108 ; prov:atTime "2026-12-28T20:36:08Z"^^xsd:dateTime ;
+  bsv:platformCount 55 ; bsv:unknownCount 0 .
+
+<#2026-12-28-C11110> a bsv:WardSnapshot ; bsv:ward sac:C11110 ; prov:atTime "2026-12-28T20:36:08Z"^^xsd:dateTime ;
+  bsv:platformCount 77 ; bsv:unknownCount 75 .
+
+<#2026-12-28-C11101> a bsv:WardSnapshot ; bsv:ward sac:C11101 ; prov:atTime "2026-12-28T20:36:08Z"^^xsd:dateTime ;
+  bsv:platformCount 66 ; bsv:unknownCount 62 .

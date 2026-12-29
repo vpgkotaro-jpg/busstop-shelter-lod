@@ -41,17 +41,28 @@
   rdfs:comment "30m以内で一番近い highway=bus_stop の点。近さだけで選んだので owl:sameAs にはしていない。"@ja .
 :matchDistance a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ;
   rdfs:label "対応する点までの距離（m）"@ja, "distance to matched node (m)"@en .
-:ward a owl:ObjectProperty ; rdfs:domain :Platform ; rdfs:label "区（統計LODの標準地域コード）"@ja, "ward"@en ;
+:ward a owl:ObjectProperty ; rdfs:label "区（統計LODの標準地域コード）"@ja, "ward"@en ;
   rdfs:comment "その区のコミュニティバスのデータに載っているのりば。"@ja .
 :mesh a owl:ObjectProperty ; rdfs:domain :Platform ; rdfs:range :MeshCell ; rdfs:label "のりばを含むメッシュ"@ja, "mesh cell"@en .
 :population a owl:DatatypeProperty ; rdfs:domain :MeshCell ; rdfs:range xsd:integer ; rdfs:label "人口（2020年国勢調査）"@ja, "population, 2020 census"@en .
 :population65plus a owl:DatatypeProperty ; rdfs:domain :MeshCell ; rdfs:range xsd:integer ; rdfs:label "65歳以上人口（2020年国勢調査）"@ja, "population aged 65+, 2020 census"@en .
-:departuresPerWeekday a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "平日1日の発車本数"@ja, "departures per weekday"@en .
+:departuresPerWeekday a owl:DatatypeProperty ; rdfs:comment "2026年11月11日（水）の時刻表で数えた。"@ja ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "平日1日の発車本数"@ja, "departures per weekday"@en .
 :departuresDaytime a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "9〜16時の発車本数"@ja, "departures 9:00-16:00"@en .
 :longestGapDaytime a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "9〜16時で一番長い便の間隔（分）"@ja, "longest gap 9:00-16:00 (min)"@en .
 :meanWaitDaytime a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:decimal ;
   rdfs:label "日中の平均待ち時間（分）"@ja, "mean daytime wait (min)"@en ;
   rdfs:comment "9〜16時に時刻を見ずに来た人の平均。便の間隔の2乗の和÷間隔の和÷2。時刻を調べて来る人の待ちはこれより短い。"@ja .
 :priorityScore a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "確かめる優先度"@ja, "priority score"@en ;
-  rdfs:comment "meanWaitDaytime × メッシュの population65plus。屋根ありと記録されたのりばには付けない。ないと記録されたのりばには付ける（記録が今も合っているかを確かめる対象）。"@ja .
+  rdfs:comment "meanWaitDaytime × メッシュの population65plus。屋根ありと記録されたのりばには付けない。分からないのりばと、ないと記録されたのりばには付ける。"@ja .
 :priorityRank a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "優先度の順位"@ja, "priority rank"@en .
+
+:StopPlace a owl:Class ; rdfs:label "停留所"@ja, "Stop place"@en ;
+  rdfs:comment "同じ名前ののりばのまとまり。GTFSのstop_idの「_」より前が同じもの。"@ja .
+:stopPlace a owl:ObjectProperty ; rdfs:domain :Platform ; rdfs:range :StopPlace ;
+  rdfs:label "のりばが属する停留所"@ja, "stop place"@en .
+:servedBy a owl:ObjectProperty ; rdfs:domain :Platform ; rdfs:range gtfs:Route ;
+  rdfs:label "通る路線"@ja, "served by route"@en ; rdfs:comment "曜日を問わず、そののりばに止まる便がある路線。"@ja .
+:WardSnapshot a owl:Class ; rdfs:label "ある時点の区の集計"@ja, "Ward snapshot"@en ;
+  rdfs:comment "OpenStreetMapのその時点の状態で数えた、区ごとの記録の数。時刻は prov:atTime。"@ja .
+:platformCount a owl:DatatypeProperty ; rdfs:domain :WardSnapshot ; rdfs:range xsd:integer ; rdfs:label "のりばの数"@ja, "platforms"@en .
+:unknownCount a owl:DatatypeProperty ; rdfs:domain :WardSnapshot ; rdfs:range xsd:integer ; rdfs:label "屋根の有無が分からないのりばの数"@ja, "platforms with unknown shelter"@en .

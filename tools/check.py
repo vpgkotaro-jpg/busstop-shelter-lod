@@ -5,7 +5,7 @@ from rdflib import Graph
 from pyshacl import validate
 R = sys.argv[1]
 g = Graph()
-for f in ('data/all.ttl', 'data/dataset.ttl', 'vocab.ttl'): g.parse(os.path.join(R, f))
+for f in ('data/all.ttl', 'data/dataset.ttl', 'data/snapshots.ttl', 'vocab.ttl'): g.parse(os.path.join(R, f))
 ok, _, text = validate(g, shacl_graph=Graph().parse(os.path.join(R, 'shapes.ttl')))
 print('SHACL', 'OK' if ok else text)
 for f in sorted(glob.glob(os.path.join(R, 'queries', '*.rq'))):

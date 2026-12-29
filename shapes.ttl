@@ -22,3 +22,11 @@
 :MeshShape a sh:NodeShape ; sh:targetClass bsv:MeshCell ;
   sh:property [ sh:path bsv:population65plus ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ] ;
   sh:property [ sh:path bsv:population ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+:PlatformLinkShape a sh:NodeShape ; sh:targetClass bsv:Platform ;
+  sh:property [ sh:path bsv:stopPlace ; sh:class bsv:StopPlace ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path bsv:servedBy ; sh:class <http://vocab.gtfs.org/terms#Route> ] .
+
+:SnapshotShape a sh:NodeShape ; sh:targetClass bsv:WardSnapshot ;
+  sh:property [ sh:path bsv:platformCount ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ; sh:minExclusive 0 ] ;
+  sh:property [ sh:path bsv:unknownCount ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ; sh:lessThanOrEquals bsv:platformCount ] .

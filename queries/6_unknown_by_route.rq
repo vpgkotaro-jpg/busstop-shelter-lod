@@ -1,0 +1,9 @@
+# 路線ごとに、屋根の有無が分からないのりばの数
+PREFIX bsv: <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?路線 (COUNT(DISTINCT ?s) AS ?のりば) (SUM(?u) AS ?分からない) WHERE {
+  ?s bsv:servedBy ?r ; bsv:shelterRecord ?k .
+  ?r rdfs:label ?路線 .
+  BIND(IF(?k IN (bsv:recordMissing, bsv:recordNoStop), 1, 0) AS ?u)
+} GROUP BY ?路線 ORDER BY DESC(?分からない)
