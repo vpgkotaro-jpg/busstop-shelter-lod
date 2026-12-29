@@ -11,7 +11,7 @@
 - 平日日中の平均待ちを区ごとに中央値で比べると、一番長いのは岩槻区の45.7分。分からない割合も一番高い。
 - 平均待ちの中央値は、分からないのりば35.5分、分かるのりば28.9分。これは待ちの長い区に「分からない」が多いため。区の中で比べようにも、岩槻・見沼・西では記録のあるのりばが2〜4しかなく、記録がないことと待ちの長さの関係はこのデータでは判断できない。
 - 75のりばは、OpenStreetMapに点がある。現地を見て `shelter` に yes か no を書けば「分からない」ではなくなる。
-- 2026年10月29日と12月28日のOpenStreetMapで同じ集計をした。その間に範囲内のバス停の点は16増えて4消えたが、分からないのりばは223のまま、400のりばの記録は1件も変わっていない（`data/snapshots.ttl`）。待っていて埋まるものではなさそうなので、確認用の表を作った。
+- 2026年10月29日と12月28日のOpenStreetMapで同じ集計をした。その間に範囲内のバス停の点は16増えて3消えたが、分からないのりばは223のまま、400のりばの記録は1件も変わっていない（区ごとの数は `data/snapshots.ttl`、のりばごとの記録は `data/compare_osm.csv`）。待っていて埋まるものではなさそうなので、確認用の表を作った。
 
 ## OpenStreetMapだけで足りないのか
 
@@ -35,12 +35,13 @@ CSVでは、shelterが空のバス停と no のバス停を同じ「屋根なし
 | OpenStreetMapの点 | `bsv:matchedNode`（近さだけの対応なので `owl:sameAs` にしない） |
 | GTFS語彙、schema.org | `rdf:type` |
 | 路線（GTFSのroutes） | `bsv:servedBy` |
-| 停留所（同じ名前ののりばのまとまり） | `bsv:stopPlace` |
+| 停留所（stop_idの前半が同じのりばのまとまり） | `bsv:stopPlace` |
 
 ## ファイル
 
-- `data/all.ttl` 全部（9,838トリプル）。`data/<区>.ttl` 区ごと。のりばのURIは `data/iwatsuki.ttl#s17_1` の形
+- `data/all.ttl` 全部（9,821トリプル）。`data/<区>.ttl` 区ごと。のりばのURIは `data/iwatsuki.ttl#s17_1` の形
 - `data/routes.ttl` 路線8本　`data/snapshots.ttl` 時点ごとの集計
+- `data/compare_osm.csv` 10月29日と12月28日のOpenStreetMapの記録を、のりばごとに並べた表（`tools/compare_osm.py` で作り直せる）
 - `data/survey.csv` 分からない223のりばの確認用の表。見た日・屋根・ベンチの欄が空いている
 - `data/dataset.ttl` 出どころとライセンス（DCAT、PROV、VoID）
 - `vocab.ttl` 語彙　`shapes.ttl` SHACL　`queries/` SPARQLの例
@@ -63,18 +64,19 @@ python tools/check.py .
 - 地元の人：`data/survey.csv` を印刷して近所ののりばを見て回り、OpenStreetMapに `shelter` を書き足す。点がすでにある75のりばは `queries/4_add_tag_only.rq` で出る。
 - 市や事業者：`queries/3_confirmed_no_shelter.rq` で、本数があり屋根もベンチもないと記録された場所を拾い、現地で確かめる。
 
-- 見に行く順は、平均待ち×500mメッシュの65歳以上人口。1日5本以下の17のりばは時刻を調べて来る人が多いと考え、SPARQLの例とページの一覧から外した（`bsv:priorityScore` は付けてある）。
+- 見に行く順は、平均待ち×500mメッシュの65歳以上人口。1日5本以下の17のりばは時刻を調べて来る人が多いと考え、SPARQLの例とページの一覧から外した。`bsv:priorityRank` も付けず、確認用の表では最後に置いた（`bsv:priorityScore` は付けてある）。
 
 ## 更新
 
 データや語彙を変えるたびに、GitHub ActionsがSHACLの検査と全部のSPARQLを回す（`.github/workflows/check.yml`）。間違いの報告はGitHubのIssueで受ける。
 
-版は `data/dataset.ttl` の `owl:versionInfo` とGitHubのリリースで管理する。今は1.1.0。作り直しの目安は、市のフィードが更新されたときと、OpenStreetMapの書き足しを反映するとき。のりばのURIはフィードのstop_idから作るので、作り直しても変わらない（市がstop_idを変えた場合を除く）。
+版は `data/dataset.ttl` の `owl:versionInfo` とGitHubのリリースで管理する。今は1.2.0。作り直しの目安は、市のフィードが更新されたときと、OpenStreetMapの書き足しを反映するとき。のりばのURIはフィードのstop_idから作るので、作り直しても変わらない（市がstop_idを変えた場合を除く）。
 
 ## 限界
 
 - 時刻表は2026年11月11日（水）の1日分で計算した。土日の本数とは違う。
 - 待ち時間は9〜16時に時刻を見ずに来た人の平均。時刻を調べて来る人の待ちはこれより短い。
+- 9時と16時で区切って計算したので、16時より後の便は見ていない。日中に1本しか来ないのりばが6つあり、その数字は特に粗い。
 - 「停留所が地図にない」は30m以内に点が見つからないという意味で、現地に屋根がないという意味ではない。
 - 対応は距離だけ。向かい合うのりばが同じ点に当たったものが8組ある。
 - OpenStreetMapは2026年12月28日、時刻表は12月29日に取得した（時刻表は10月29日のものと同じ中身）。現地の確認はしていない。

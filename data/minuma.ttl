@@ -22,7 +22,7 @@
     bsv:longestGapDaytime 31 ;
     bsv:meanWaitDaytime 14.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965942> ;
-    bsv:priorityRank 355 ;
+    bsv:priorityRank 339 ;
     bsv:priorityScore 3533 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -46,7 +46,7 @@
     bsv:matchedNode osmn:8378478045 ;
     bsv:meanWaitDaytime 29.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965942> ;
-    bsv:priorityRank 326 ;
+    bsv:priorityRank 310 ;
     bsv:priorityScore 7044 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -70,7 +70,7 @@
     bsv:matchedNode osmn:8378478046 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965942> ;
-    bsv:priorityRank 330 ;
+    bsv:priorityRank 314 ;
     bsv:priorityScore 6719 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -94,7 +94,7 @@
     bsv:matchedNode osmn:8378478041 ;
     bsv:meanWaitDaytime 29.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965942> ;
-    bsv:priorityRank 327 ;
+    bsv:priorityRank 311 ;
     bsv:priorityScore 7017 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -118,7 +118,7 @@
     bsv:matchedNode osmn:8378478042 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965942> ;
-    bsv:priorityRank 331 ;
+    bsv:priorityRank 315 ;
     bsv:priorityScore 6716 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -140,7 +140,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 29.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965944> ;
-    bsv:priorityRank 374 ;
+    bsv:priorityRank 357 ;
     bsv:priorityScore 961 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -162,7 +162,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965944> ;
-    bsv:priorityRank 375 ;
+    bsv:priorityRank 358 ;
     bsv:priorityScore 920 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -184,7 +184,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 29.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965943> ;
-    bsv:priorityRank 370 ;
+    bsv:priorityRank 353 ;
     bsv:priorityScore 1276 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -206,7 +206,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965943> ;
-    bsv:priorityRank 372 ;
+    bsv:priorityRank 355 ;
     bsv:priorityScore 1226 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -228,7 +228,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 29.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965943> ;
-    bsv:priorityRank 371 ;
+    bsv:priorityRank 354 ;
     bsv:priorityScore 1276 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -250,7 +250,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965943> ;
-    bsv:priorityRank 373 ;
+    bsv:priorityRank 356 ;
     bsv:priorityScore 1226 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -274,7 +274,7 @@
     bsv:matchedNode osmn:7502455738 ;
     bsv:meanWaitDaytime 28.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965934> ;
-    bsv:priorityRank 325 ;
+    bsv:priorityRank 309 ;
     bsv:priorityScore 7053 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -296,7 +296,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965934> ;
-    bsv:priorityRank 329 ;
+    bsv:priorityRank 313 ;
     bsv:priorityScore 6797 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -320,7 +320,7 @@
     bsv:matchedNode osmn:8121358383 ;
     bsv:meanWaitDaytime 28.8 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975032> ;
-    bsv:priorityRank 280 ;
+    bsv:priorityRank 264 ;
     bsv:priorityScore 11466 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -344,7 +344,7 @@
     bsv:matchedNode osmn:8121358382 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975032> ;
-    bsv:priorityRank 286 ;
+    bsv:priorityRank 270 ;
     bsv:priorityScore 11087 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -368,7 +368,7 @@
     bsv:matchedNode osmn:8379780536 ;
     bsv:meanWaitDaytime 28.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975032> ;
-    bsv:priorityRank 281 ;
+    bsv:priorityRank 265 ;
     bsv:priorityScore 11429 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -392,7 +392,7 @@
     bsv:matchedNode osmn:8121358405 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975032> ;
-    bsv:priorityRank 285 ;
+    bsv:priorityRank 269 ;
     bsv:priorityScore 11088 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -414,7 +414,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.6 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975034> ;
-    bsv:priorityRank 237 ;
+    bsv:priorityRank 227 ;
     bsv:priorityScore 15603 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -436,7 +436,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975034> ;
-    bsv:priorityRank 241 ;
+    bsv:priorityRank 231 ;
     bsv:priorityScore 15187 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -460,7 +460,7 @@
     bsv:matchedNode osmn:12360978880 ;
     bsv:meanWaitDaytime 55.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965863> ;
-    bsv:priorityRank 328 ;
+    bsv:priorityRank 312 ;
     bsv:priorityScore 6797 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1> ;
     bsv:shelterRecord bsv:recordMissing ;
@@ -483,7 +483,7 @@
     bsv:matchedNode osmn:8379780520 ;
     bsv:meanWaitDaytime 18.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975034> ;
-    bsv:priorityRank 295 ;
+    bsv:priorityRank 279 ;
     bsv:priorityScore 10177 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -505,7 +505,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975132> ;
-    bsv:priorityRank 12 ;
+    bsv:priorityRank 6 ;
     bsv:priorityScore 47217 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -527,7 +527,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975132> ;
-    bsv:priorityRank 15 ;
+    bsv:priorityRank 7 ;
     bsv:priorityScore 46425 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -549,7 +549,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975131> ;
-    bsv:priorityRank 219 ;
+    bsv:priorityRank 209 ;
     bsv:priorityScore 16173 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -571,7 +571,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975131> ;
-    bsv:priorityRank 227 ;
+    bsv:priorityRank 217 ;
     bsv:priorityScore 15955 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -593,7 +593,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975133> ;
-    bsv:priorityRank 209 ;
+    bsv:priorityRank 199 ;
     bsv:priorityScore 16447 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -615,7 +615,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975133> ;
-    bsv:priorityRank 214 ;
+    bsv:priorityRank 204 ;
     bsv:priorityScore 16281 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -637,7 +637,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975133> ;
-    bsv:priorityRank 210 ;
+    bsv:priorityRank 200 ;
     bsv:priorityScore 16412 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -659,7 +659,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975133> ;
-    bsv:priorityRank 212 ;
+    bsv:priorityRank 202 ;
     bsv:priorityScore 16302 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -681,7 +681,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975231> ;
-    bsv:priorityRank 258 ;
+    bsv:priorityRank 247 ;
     bsv:priorityScore 13819 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -703,7 +703,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975231> ;
-    bsv:priorityRank 259 ;
+    bsv:priorityRank 248 ;
     bsv:priorityScore 13753 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -725,7 +725,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975222> ;
-    bsv:priorityRank 165 ;
+    bsv:priorityRank 155 ;
     bsv:priorityScore 18768 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -747,7 +747,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975222> ;
-    bsv:priorityRank 167 ;
+    bsv:priorityRank 157 ;
     bsv:priorityScore 18737 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -769,7 +769,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975222> ;
-    bsv:priorityRank 168 ;
+    bsv:priorityRank 158 ;
     bsv:priorityScore 18737 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -791,7 +791,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975222> ;
-    bsv:priorityRank 166 ;
+    bsv:priorityRank 156 ;
     bsv:priorityScore 18768 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -815,7 +815,7 @@
     bsv:matchedNode osmn:8440005283 ;
     bsv:meanWaitDaytime 28.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975221> ;
-    bsv:priorityRank 163 ;
+    bsv:priorityRank 153 ;
     bsv:priorityScore 19022 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -839,7 +839,7 @@
     bsv:matchedNode osmn:8440005284 ;
     bsv:meanWaitDaytime 28.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975221> ;
-    bsv:priorityRank 158 ;
+    bsv:priorityRank 148 ;
     bsv:priorityScore 19139 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -861,7 +861,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975221> ;
-    bsv:priorityRank 164 ;
+    bsv:priorityRank 154 ;
     bsv:priorityScore 19001 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -885,7 +885,7 @@
     bsv:matchedNode osmn:8440005277 ;
     bsv:meanWaitDaytime 28.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975123> ;
-    bsv:priorityRank 181 ;
+    bsv:priorityRank 171 ;
     bsv:priorityScore 18104 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -909,7 +909,7 @@
     bsv:matchedNode osmn:8360781131 ;
     bsv:meanWaitDaytime 55.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965952> ;
-    bsv:priorityRank 348 ;
+    bsv:priorityRank 332 ;
     bsv:priorityScore 4601 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1> ;
     bsv:shelterRecord bsv:recordMissing ;
@@ -932,7 +932,7 @@
     bsv:matchedNode osmn:8360781130 ;
     bsv:meanWaitDaytime 53.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965952> ;
-    bsv:priorityRank 349 ;
+    bsv:priorityRank 333 ;
     bsv:priorityScore 4459 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1> ;
     bsv:shelterRecord bsv:recordMissing ;
@@ -955,7 +955,7 @@
     bsv:matchedNode osmn:8440005270 ;
     bsv:meanWaitDaytime 21.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975123> ;
-    bsv:priorityRank 261 ;
+    bsv:priorityRank 250 ;
     bsv:priorityScore 13465 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -977,7 +977,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975121> ;
-    bsv:priorityRank 270 ;
+    bsv:priorityRank 255 ;
     bsv:priorityScore 12150 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -999,7 +999,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975121> ;
-    bsv:priorityRank 266 ;
+    bsv:priorityRank 252 ;
     bsv:priorityScore 12520 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1021,7 +1021,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975023> ;
-    bsv:priorityRank 290 ;
+    bsv:priorityRank 274 ;
     bsv:priorityScore 10893 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1043,7 +1043,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 28.8 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975023> ;
-    bsv:priorityRank 283 ;
+    bsv:priorityRank 267 ;
     bsv:priorityScore 11265 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1067,7 +1067,7 @@
     bsv:matchedNode osmn:8399493693 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975122> ;
-    bsv:priorityRank 282 ;
+    bsv:priorityRank 266 ;
     bsv:priorityScore 11338 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1091,7 +1091,7 @@
     bsv:matchedNode osmn:8399493692 ;
     bsv:meanWaitDaytime 28.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975122> ;
-    bsv:priorityRank 279 ;
+    bsv:priorityRank 263 ;
     bsv:priorityScore 11765 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1113,7 +1113,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975131> ;
-    bsv:priorityRank 229 ;
+    bsv:priorityRank 219 ;
     bsv:priorityScore 15908 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1135,7 +1135,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 29.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975131> ;
-    bsv:priorityRank 208 ;
+    bsv:priorityRank 198 ;
     bsv:priorityScore 16564 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1157,7 +1157,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975131> ;
-    bsv:priorityRank 228 ;
+    bsv:priorityRank 218 ;
     bsv:priorityScore 15912 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1179,7 +1179,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 29.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975131> ;
-    bsv:priorityRank 206 ;
+    bsv:priorityRank 196 ;
     bsv:priorityScore 16626 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1201,7 +1201,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975134> ;
-    bsv:priorityRank 148 ;
+    bsv:priorityRank 138 ;
     bsv:priorityScore 19917 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1223,7 +1223,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 29.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975134> ;
-    bsv:priorityRank 130 ;
+    bsv:priorityRank 120 ;
     bsv:priorityScore 20952 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1245,7 +1245,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975134> ;
-    bsv:priorityRank 147 ;
+    bsv:priorityRank 137 ;
     bsv:priorityScore 19932 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1267,7 +1267,7 @@
     bsv:longestGapDaytime 60 ;
     bsv:meanWaitDaytime 29.5 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975134> ;
-    bsv:priorityRank 129 ;
+    bsv:priorityRank 119 ;
     bsv:priorityScore 21039 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1291,7 +1291,7 @@
     bsv:matchedNode osmn:8399273392 ;
     bsv:meanWaitDaytime 28.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975134> ;
-    bsv:priorityRank 145 ;
+    bsv:priorityRank 135 ;
     bsv:priorityScore 19973 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1315,7 +1315,7 @@
     bsv:matchedNode osmn:8151641658 ;
     bsv:meanWaitDaytime 29.6 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975143> ;
-    bsv:priorityRank 193 ;
+    bsv:priorityRank 183 ;
     bsv:priorityScore 17430 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1339,7 +1339,7 @@
     bsv:matchedNode osmn:8399273371 ;
     bsv:meanWaitDaytime 28.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975141> ;
-    bsv:priorityRank 296 ;
+    bsv:priorityRank 280 ;
     bsv:priorityScore 9958 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1363,7 +1363,7 @@
     bsv:matchedNode osmn:8399273372 ;
     bsv:meanWaitDaytime 29.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975141> ;
-    bsv:priorityRank 294 ;
+    bsv:priorityRank 278 ;
     bsv:priorityScore 10552 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1387,7 +1387,7 @@
     bsv:matchedNode osmn:8360781132 ;
     bsv:meanWaitDaytime 55.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965854> ;
-    bsv:priorityRank 376 ;
+    bsv:priorityRank 359 ;
     bsv:priorityScore 610 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1> ;
     bsv:shelterRecord bsv:recordMissing ;
@@ -1410,7 +1410,7 @@
     bsv:matchedNode osmn:8360781133 ;
     bsv:meanWaitDaytime 53.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965854> ;
-    bsv:priorityRank 377 ;
+    bsv:priorityRank 360 ;
     bsv:priorityScore 591 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1> ;
     bsv:shelterRecord bsv:recordMissing ;
@@ -1433,7 +1433,7 @@
     bsv:matchedNode osmn:8399273373 ;
     bsv:meanWaitDaytime 28.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975043> ;
-    bsv:priorityRank 363 ;
+    bsv:priorityRank 346 ;
     bsv:priorityScore 2472 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1457,7 +1457,7 @@
     bsv:matchedNode osmn:8399273374 ;
     bsv:meanWaitDaytime 29.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975141> ;
-    bsv:priorityRank 292 ;
+    bsv:priorityRank 276 ;
     bsv:priorityScore 10600 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1481,7 +1481,7 @@
     bsv:matchedNode osmn:8379780520 ;
     bsv:meanWaitDaytime 30.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975034> ;
-    bsv:priorityRank 211 ;
+    bsv:priorityRank 201 ;
     bsv:priorityScore 16350 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1505,7 +1505,7 @@
     bsv:matchedNode osmn:8151641632 ;
     bsv:meanWaitDaytime 55.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965853> ;
-    bsv:priorityRank 26 ;
+    bsv:priorityRank 17 ;
     bsv:priorityScore 30640 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1> ;
     bsv:shelterRecord bsv:recordMissing ;
@@ -1528,7 +1528,7 @@
     bsv:matchedNode osmn:8151641632 ;
     bsv:meanWaitDaytime 53.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965853> ;
-    bsv:priorityRank 29 ;
+    bsv:priorityRank 20 ;
     bsv:priorityScore 29743 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1> ;
     bsv:shelterRecord bsv:recordMissing ;
@@ -1549,7 +1549,7 @@
     bsv:longestGapDaytime 120 ;
     bsv:meanWaitDaytime 55.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965853> ;
-    bsv:priorityRank 27 ;
+    bsv:priorityRank 18 ;
     bsv:priorityScore 30640 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -1570,7 +1570,7 @@
     bsv:longestGapDaytime 120 ;
     bsv:meanWaitDaytime 53.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965853> ;
-    bsv:priorityRank 30 ;
+    bsv:priorityRank 21 ;
     bsv:priorityScore 29726 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -1591,7 +1591,6 @@
     bsv:longestGapDaytime 120 ;
     bsv:meanWaitDaytime 55.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965753> ;
-    bsv:priorityRank 357 ;
     bsv:priorityScore 3493 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -1612,7 +1611,6 @@
     bsv:longestGapDaytime 120 ;
     bsv:meanWaitDaytime 55.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965851> ;
-    bsv:priorityRank 264 ;
     bsv:priorityScore 12862 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -1633,7 +1631,6 @@
     bsv:longestGapDaytime 120 ;
     bsv:meanWaitDaytime 53.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965851> ;
-    bsv:priorityRank 267 ;
     bsv:priorityScore 12456 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -1654,7 +1651,6 @@
     bsv:longestGapDaytime 120 ;
     bsv:meanWaitDaytime 55.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965851> ;
-    bsv:priorityRank 265 ;
     bsv:priorityScore 12831 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -1675,7 +1671,6 @@
     bsv:longestGapDaytime 120 ;
     bsv:meanWaitDaytime 53.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965853> ;
-    bsv:priorityRank 31 ;
     bsv:priorityScore 29726 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -1698,7 +1693,7 @@
     bsv:matchedNode osmn:8378478049 ;
     bsv:meanWaitDaytime 29.5 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965844> ;
-    bsv:priorityRank 284 ;
+    bsv:priorityRank 268 ;
     bsv:priorityScore 11138 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;
@@ -1722,7 +1717,7 @@
     bsv:matchedNode osmn:8378478048 ;
     bsv:meanWaitDaytime 27.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533965844> ;
-    bsv:priorityRank 293 ;
+    bsv:priorityRank 277 ;
     bsv:priorityScore 10552 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#minuma-2> ;

@@ -90,8 +90,10 @@ for r in rows:                       # rows are sorted by priority, highest firs
         osm_id = e['id']
         g += [(s, V.matchedNode, OSMN[str(osm_id)]), (s, V.matchDistance, num(r['osm_m']))]
     if int(r['score']) > 0:
-        rank += 1
-        g += [(s, V.priorityScore, num(r['score'])), (s, V.priorityRank, Literal(rank, datatype=XSD.integer))]
+        g.add((s, V.priorityScore, num(r['score'])))
+        if int(r['n_day']) >= 6:     # people look up the time where a bus comes 5 times a day or less: no rank
+            rank += 1
+            g.add((s, V.priorityRank, Literal(rank, datatype=XSD.integer)))
     meshes += [(m, RDF.type, V.MeshCell), (m, DCTERMS.identifier, Literal(r['mesh'])),
                (m, V.population, num(r['pop'])), (m, V.population65plus, num(r['p65']))]
     view.append({'uri': str(s), 'ward': r['ku'], 'name': r['name'], 'lat': lat, 'lon': lon, 'perDay': int(r['n_day']),
@@ -110,9 +112,10 @@ allg.serialize(os.path.join(OUT, 'all.ttl'), format='turtle', encoding='utf-8')
 json.dump(view, open(os.path.join(OUT, 'stops.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('platforms', len(rows), 'triples', len(allg), 'ranked', rank, 'matched', sum(1 for v in view if v['osm']))
 
-# field survey sheet: the platforms with no shelter record, longest wait x most older residents first
+# field survey sheet: the platforms with no shelter record, longest wait x most older residents first,
+# platforms with 5 departures a day or less at the end
 FACT = {'recordMissing': '停留所はあるが屋根の記録なし', 'recordNoStop': '停留所が地図にない'}
-todo = sorted((v for v in view if v['shelter'] in FACT), key=lambda v: (-v['score'], v['ward'], v['name'], v['uri']))
+todo = sorted((v for v in view if v['shelter'] in FACT), key=lambda v: (v['perDay'] < 6, -v['score'], v['ward'], v['name'], v['uri']))
 with open(os.path.join(OUT, 'survey.csv'), 'w', encoding='utf-8-sig', newline='') as f:
     w = csv.writer(f)
     w.writerow(['順', '区', 'のりば', '今の記録', '日中の平均待ち（分）', '平日の本数', '緯度', '経度', '地図', 'URI', '見た日', '屋根（yes/no）', 'ベンチ（yes/no）', 'メモ'])

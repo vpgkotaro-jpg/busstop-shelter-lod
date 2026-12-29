@@ -22,7 +22,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 47.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975662> ;
-    bsv:priorityRank 6 ;
+    bsv:priorityRank 2 ;
     bsv:priorityScore 53433 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -44,7 +44,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.8 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975662> ;
-    bsv:priorityRank 11 ;
+    bsv:priorityRank 5 ;
     bsv:priorityScore 51819 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -66,7 +66,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 47.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975564> ;
-    bsv:priorityRank 17 ;
+    bsv:priorityRank 8 ;
     bsv:priorityScore 35438 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -88,7 +88,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975564> ;
-    bsv:priorityRank 18 ;
+    bsv:priorityRank 9 ;
     bsv:priorityScore 34378 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -110,7 +110,7 @@
     bsv:longestGapDaytime 67 ;
     bsv:meanWaitDaytime 24.5 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975564> ;
-    bsv:priorityRank 173 ;
+    bsv:priorityRank 163 ;
     bsv:priorityScore 18456 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -132,7 +132,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 46.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975573> ;
-    bsv:priorityRank 194 ;
+    bsv:priorityRank 184 ;
     bsv:priorityScore 17408 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -154,7 +154,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 44.6 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975573> ;
-    bsv:priorityRank 205 ;
+    bsv:priorityRank 195 ;
     bsv:priorityScore 16648 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -176,7 +176,6 @@
     bsv:longestGapDaytime 220 ;
     bsv:meanWaitDaytime 75.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975571> ;
-    bsv:priorityRank 14 ;
     bsv:priorityScore 46534 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -197,7 +196,6 @@
     bsv:longestGapDaytime 195 ;
     bsv:meanWaitDaytime 66.5 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975571> ;
-    bsv:priorityRank 16 ;
     bsv:priorityScore 41081 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -218,7 +216,6 @@
     bsv:longestGapDaytime 220 ;
     bsv:meanWaitDaytime 75.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975562> ;
-    bsv:priorityRank 7 ;
     bsv:priorityScore 52702 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -239,7 +236,6 @@
     bsv:longestGapDaytime 195 ;
     bsv:meanWaitDaytime 66.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975562> ;
-    bsv:priorityRank 13 ;
     bsv:priorityScore 46556 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -260,7 +256,6 @@
     bsv:longestGapDaytime 220 ;
     bsv:meanWaitDaytime 75.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975473> ;
-    bsv:priorityRank 262 ;
     bsv:priorityScore 13362 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -281,7 +276,6 @@
     bsv:longestGapDaytime 195 ;
     bsv:meanWaitDaytime 66.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975473> ;
-    bsv:priorityRank 277 ;
     bsv:priorityScore 11812 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -302,7 +296,6 @@
     bsv:longestGapDaytime 280 ;
     bsv:meanWaitDaytime 116.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975571> ;
-    bsv:priorityRank 1 ;
     bsv:priorityScore 72100 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -323,7 +316,6 @@
     bsv:longestGapDaytime 227 ;
     bsv:meanWaitDaytime 105.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975571> ;
-    bsv:priorityRank 4 ;
     bsv:priorityScore 65315 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -344,7 +336,6 @@
     bsv:longestGapDaytime 279 ;
     bsv:meanWaitDaytime 116.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975571> ;
-    bsv:priorityRank 2 ;
     bsv:priorityScore 71895 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -365,7 +356,6 @@
     bsv:longestGapDaytime 228 ;
     bsv:meanWaitDaytime 105.8 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975571> ;
-    bsv:priorityRank 3 ;
     bsv:priorityScore 65367 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -386,7 +376,6 @@
     bsv:longestGapDaytime 278 ;
     bsv:meanWaitDaytime 116.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975572> ;
-    bsv:priorityRank 9 ;
     bsv:priorityScore 51972 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -407,7 +396,6 @@
     bsv:longestGapDaytime 229 ;
     bsv:meanWaitDaytime 105.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975474> ;
-    bsv:priorityRank 247 ;
     bsv:priorityScore 14714 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1> ;
     bsv:shelterRecord bsv:recordNoStop ;
@@ -428,7 +416,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 47.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975762> ;
-    bsv:priorityRank 361 ;
+    bsv:priorityRank 344 ;
     bsv:priorityScore 2673 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -450,7 +438,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 46.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975473> ;
-    bsv:priorityRank 308 ;
+    bsv:priorityRank 292 ;
     bsv:priorityScore 8226 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -472,7 +460,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 44.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975473> ;
-    bsv:priorityRank 318 ;
+    bsv:priorityRank 302 ;
     bsv:priorityScore 7904 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -494,7 +482,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 46.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975471> ;
-    bsv:priorityRank 300 ;
+    bsv:priorityRank 284 ;
     bsv:priorityScore 9545 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -516,7 +504,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 44.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975471> ;
-    bsv:priorityRank 304 ;
+    bsv:priorityRank 288 ;
     bsv:priorityScore 9182 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -538,7 +526,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.8 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975364> ;
-    bsv:priorityRank 139 ;
+    bsv:priorityRank 129 ;
     bsv:priorityScore 20211 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -560,7 +548,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 44.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975364> ;
-    bsv:priorityRank 157 ;
+    bsv:priorityRank 147 ;
     bsv:priorityScore 19515 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -584,7 +572,7 @@
     bsv:matchedNode osmn:4813141504 ;
     bsv:meanWaitDaytime 45.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975462> ;
-    bsv:priorityRank 305 ;
+    bsv:priorityRank 289 ;
     bsv:priorityScore 8829 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -608,7 +596,7 @@
     bsv:matchedNode osmn:4813141504 ;
     bsv:meanWaitDaytime 44.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975462> ;
-    bsv:priorityRank 306 ;
+    bsv:priorityRank 290 ;
     bsv:priorityScore 8536 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -630,7 +618,7 @@
     bsv:longestGapDaytime 92 ;
     bsv:meanWaitDaytime 34.8 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975464> ;
-    bsv:priorityRank 49 ;
+    bsv:priorityRank 39 ;
     bsv:priorityScore 26136 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -652,7 +640,7 @@
     bsv:longestGapDaytime 92 ;
     bsv:meanWaitDaytime 34.8 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975464> ;
-    bsv:priorityRank 50 ;
+    bsv:priorityRank 40 ;
     bsv:priorityScore 26093 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -674,7 +662,7 @@
     bsv:longestGapDaytime 92 ;
     bsv:meanWaitDaytime 34.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975561> ;
-    bsv:priorityRank 249 ;
+    bsv:priorityRank 238 ;
     bsv:priorityScore 14659 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -696,7 +684,7 @@
     bsv:longestGapDaytime 92 ;
     bsv:meanWaitDaytime 34.5 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975463> ;
-    bsv:priorityRank 20 ;
+    bsv:priorityRank 11 ;
     bsv:priorityScore 33269 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -718,7 +706,7 @@
     bsv:longestGapDaytime 92 ;
     bsv:meanWaitDaytime 34.5 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975463> ;
-    bsv:priorityRank 21 ;
+    bsv:priorityRank 12 ;
     bsv:priorityScore 33228 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -740,7 +728,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975461> ;
-    bsv:priorityRank 109 ;
+    bsv:priorityRank 99 ;
     bsv:priorityScore 21692 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -762,7 +750,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 44.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975461> ;
-    bsv:priorityRank 124 ;
+    bsv:priorityRank 114 ;
     bsv:priorityScore 21317 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -784,7 +772,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 47.8 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975771> ;
-    bsv:priorityRank 344 ;
+    bsv:priorityRank 328 ;
     bsv:priorityScore 5208 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -806,7 +794,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 46.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975771> ;
-    bsv:priorityRank 345 ;
+    bsv:priorityRank 329 ;
     bsv:priorityScore 5114 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -830,7 +818,7 @@
     bsv:matchedNode osmn:2781026740 ;
     bsv:meanWaitDaytime 45.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975461> ;
-    bsv:priorityRank 110 ;
+    bsv:priorityRank 100 ;
     bsv:priorityScore 21692 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -854,7 +842,7 @@
     bsv:matchedNode osmn:2781026740 ;
     bsv:meanWaitDaytime 44.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975461> ;
-    bsv:priorityRank 125 ;
+    bsv:priorityRank 115 ;
     bsv:priorityScore 21317 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -876,7 +864,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975452> ;
-    bsv:priorityRank 105 ;
+    bsv:priorityRank 95 ;
     bsv:priorityScore 21819 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -898,7 +886,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 44.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975452> ;
-    bsv:priorityRank 119 ;
+    bsv:priorityRank 109 ;
     bsv:priorityScore 21470 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -920,7 +908,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975452> ;
-    bsv:priorityRank 106 ;
+    bsv:priorityRank 96 ;
     bsv:priorityScore 21813 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -942,7 +930,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 44.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975452> ;
-    bsv:priorityRank 118 ;
+    bsv:priorityRank 108 ;
     bsv:priorityScore 21492 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -966,7 +954,7 @@
     bsv:matchedNode osmn:2781017110 ;
     bsv:meanWaitDaytime 45.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975452> ;
-    bsv:priorityRank 107 ;
+    bsv:priorityRank 97 ;
     bsv:priorityScore 21810 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -990,7 +978,7 @@
     bsv:matchedNode osmn:2781017110 ;
     bsv:meanWaitDaytime 44.5 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975354> ;
-    bsv:priorityRank 112 ;
+    bsv:priorityRank 102 ;
     bsv:priorityScore 21649 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1014,7 +1002,7 @@
     bsv:matchedNode osmn:8204053441 ;
     bsv:meanWaitDaytime 32.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975451> ;
-    bsv:priorityRank 189 ;
+    bsv:priorityRank 179 ;
     bsv:priorityScore 17880 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1036,7 +1024,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975353> ;
-    bsv:priorityRank 117 ;
+    bsv:priorityRank 107 ;
     bsv:priorityScore 21549 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1058,7 +1046,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 44.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975353> ;
-    bsv:priorityRank 123 ;
+    bsv:priorityRank 113 ;
     bsv:priorityScore 21323 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1080,7 +1068,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975353> ;
-    bsv:priorityRank 116 ;
+    bsv:priorityRank 106 ;
     bsv:priorityScore 21566 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1102,7 +1090,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 44.8 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975353> ;
-    bsv:priorityRank 121 ;
+    bsv:priorityRank 111 ;
     bsv:priorityScore 21358 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1124,7 +1112,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975354> ;
-    bsv:priorityRank 100 ;
+    bsv:priorityRank 90 ;
     bsv:priorityScore 22060 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1146,7 +1134,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975352> ;
-    bsv:priorityRank 28 ;
+    bsv:priorityRank 19 ;
     bsv:priorityScore 30168 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1170,7 +1158,7 @@
     bsv:matchedNode osmn:8204053450 ;
     bsv:meanWaitDaytime 45.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975354> ;
-    bsv:priorityRank 101 ;
+    bsv:priorityRank 91 ;
     bsv:priorityScore 22060 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1194,7 +1182,7 @@
     bsv:matchedNode osmn:4358054105 ;
     bsv:meanWaitDaytime 45.1 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975354> ;
-    bsv:priorityRank 103 ;
+    bsv:priorityRank 93 ;
     bsv:priorityScore 21973 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1216,7 +1204,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975363> ;
-    bsv:priorityRank 54 ;
+    bsv:priorityRank 44 ;
     bsv:priorityScore 25757 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1238,7 +1226,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975363> ;
-    bsv:priorityRank 56 ;
+    bsv:priorityRank 46 ;
     bsv:priorityScore 25683 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1260,7 +1248,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 47.8 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975773> ;
-    bsv:priorityRank 368 ;
+    bsv:priorityRank 351 ;
     bsv:priorityScore 1769 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1282,7 +1270,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 46.8 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975773> ;
-    bsv:priorityRank 369 ;
+    bsv:priorityRank 352 ;
     bsv:priorityScore 1730 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1304,7 +1292,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975361> ;
-    bsv:priorityRank 120 ;
+    bsv:priorityRank 110 ;
     bsv:priorityScore 21385 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1326,7 +1314,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975361> ;
-    bsv:priorityRank 122 ;
+    bsv:priorityRank 112 ;
     bsv:priorityScore 21345 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1348,7 +1336,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.5 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975364> ;
-    bsv:priorityRank 142 ;
+    bsv:priorityRank 132 ;
     bsv:priorityScore 20049 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1370,7 +1358,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.4 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975364> ;
-    bsv:priorityRank 144 ;
+    bsv:priorityRank 134 ;
     bsv:priorityScore 20033 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1392,7 +1380,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.5 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975364> ;
-    bsv:priorityRank 141 ;
+    bsv:priorityRank 131 ;
     bsv:priorityScore 20077 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1414,7 +1402,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.5 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975362> ;
-    bsv:priorityRank 135 ;
+    bsv:priorityRank 125 ;
     bsv:priorityScore 20583 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1436,7 +1424,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975362> ;
-    bsv:priorityRank 133 ;
+    bsv:priorityRank 123 ;
     bsv:priorityScore 20636 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1458,7 +1446,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 47.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975774> ;
-    bsv:priorityRank 127 ;
+    bsv:priorityRank 117 ;
     bsv:priorityScore 21253 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1480,7 +1468,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 46.6 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975774> ;
-    bsv:priorityRank 132 ;
+    bsv:priorityRank 122 ;
     bsv:priorityScore 20693 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1502,7 +1490,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 47.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975772> ;
-    bsv:priorityRank 179 ;
+    bsv:priorityRank 169 ;
     bsv:priorityScore 18257 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1524,7 +1512,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 46.5 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975772> ;
-    bsv:priorityRank 192 ;
+    bsv:priorityRank 182 ;
     bsv:priorityScore 17699 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1546,7 +1534,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 48.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975674> ;
-    bsv:priorityRank 226 ;
+    bsv:priorityRank 216 ;
     bsv:priorityScore 16024 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1568,7 +1556,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 46.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975674> ;
-    bsv:priorityRank 238 ;
+    bsv:priorityRank 228 ;
     bsv:priorityScore 15467 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1590,7 +1578,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 47.8 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975671> ;
-    bsv:priorityRank 250 ;
+    bsv:priorityRank 239 ;
     bsv:priorityScore 14630 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1612,7 +1600,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 46.2 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975671> ;
-    bsv:priorityRank 256 ;
+    bsv:priorityRank 245 ;
     bsv:priorityScore 14128 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1634,7 +1622,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 47.7 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975671> ;
-    bsv:priorityRank 252 ;
+    bsv:priorityRank 241 ;
     bsv:priorityScore 14582 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1656,7 +1644,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 46.0 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975662> ;
-    bsv:priorityRank 8 ;
+    bsv:priorityRank 3 ;
     bsv:priorityScore 52110 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1678,7 +1666,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 47.3 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975662> ;
-    bsv:priorityRank 5 ;
+    bsv:priorityRank 1 ;
     bsv:priorityScore 53598 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
@@ -1700,7 +1688,7 @@
     bsv:longestGapDaytime 115 ;
     bsv:meanWaitDaytime 45.9 ;
     bsv:mesh <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/mesh.ttl#m533975662> ;
-    bsv:priorityRank 10 ;
+    bsv:priorityRank 4 ;
     bsv:priorityScore 51961 ;
     bsv:servedBy <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-1>,
         <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/data/routes.ttl#iwatsuki-2> ;
