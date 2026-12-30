@@ -53,9 +53,9 @@
   rdfs:label "日中の平均待ち時間（分）"@ja, "mean daytime wait (min)"@en ;
   rdfs:comment "9〜16時に時刻を見ずに来た人の平均。便の間隔の2乗の和÷間隔の和÷2。時刻を調べて来る人の待ちはこれより短い。9時と16時で区切って計算し、16時より後の便は見ていない。"@ja .
 :priorityScore a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "確かめる優先度"@ja, "priority score"@en ;
-  rdfs:comment "meanWaitDaytime × メッシュの population65plus。屋根ありと記録されたのりばには付けない。分からないのりばと、ないと記録されたのりばには付ける。"@ja .
+  rdfs:comment "平均待ち（丸める前の値）× メッシュの population65plus を整数に丸めたもの。meanWaitDaytime は小数1桁に丸めてあるので、掛け直すと少しずれる。屋根ありと記録されたのりばには付けない。分からないのりばと、ないと記録されたのりばには付ける。"@ja .
 :priorityRank a owl:DatatypeProperty ; rdfs:domain :Platform ; rdfs:range xsd:integer ; rdfs:label "優先度の順位"@ja, "priority rank"@en ;
-  rdfs:comment "priorityScore の高い順。平日の便が6本以上あるのりばだけに付ける。"@ja .
+  rdfs:comment "priorityScore の高い順の通し番号。平日の便が6本以上あるのりばだけに付ける。「ないと記録」ののりばも含むので、分からないのりばだけを見るときは shelterRecord で絞る。"@ja .
 
 :StopPlace a owl:Class ; rdfs:label "停留所"@ja, "Stop place"@en ;
   rdfs:comment "GTFSのstop_idの「_」より前が同じのりばのまとまり。名前が同じでも番号が違えば別の停留所になる。"@ja .

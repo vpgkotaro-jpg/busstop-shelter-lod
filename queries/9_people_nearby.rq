@@ -1,0 +1,10 @@
+# 屋根の有無が分からないのりばがあるメッシュに住む65歳以上の人数（区ごと。同じメッシュは区の中で1回だけ数える）
+PREFIX bsv: <https://vpgkotaro-jpg.github.io/busstop-shelter-lod/vocab.ttl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?区 (COUNT(?m) AS ?メッシュ) (SUM(?p) AS ?高齢者) WHERE {
+  { SELECT DISTINCT ?w ?m WHERE {
+      ?s bsv:ward ?w ; bsv:mesh ?m ; bsv:shelterRecord ?r .
+      FILTER(?r IN (bsv:recordMissing, bsv:recordNoStop)) } }
+  ?m bsv:population65plus ?p .
+  ?w rdfs:label ?区 .
+} GROUP BY ?区 ORDER BY DESC(?高齢者)

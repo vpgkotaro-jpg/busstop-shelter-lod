@@ -7,11 +7,12 @@
 ## 分かったこと
 
 - 屋根の有無が分からないのりばは400のうち223（停留所の点はあるが屋根の記録なし75、停留所の点そのものが地図にない148）。
+- 223のりばがある500mメッシュは83。そこに住む65歳以上は37,376人（2020年国勢調査。`queries/9_people_nearby.rq` で区ごとに出る）。近くに住む人の数で、バスを使う人の数ではない。
 - 分からない割合は、岩槻区97%、見沼区96%、西区94%、桜区15%、北区6%、南区0%。岩槻区の75のうち68は、停留所の点そのものがない。
 - 平日日中の平均待ちを区ごとに中央値で比べると、一番長いのは岩槻区の45.7分。分からない割合も一番高い。
 - 平均待ちの中央値は、分からないのりば35.5分、分かるのりば28.9分。これは待ちの長い区に「分からない」が多いため。区の中で比べようにも、岩槻・見沼・西では記録のあるのりばが2〜4しかなく、記録がないことと待ちの長さの関係はこのデータでは判断できない。
 - 75のりばは、OpenStreetMapに点がある。現地を見て `shelter` に yes か no を書けば「分からない」ではなくなる。
-- 2026年10月29日と12月28日のOpenStreetMapで同じ集計をした。その間に範囲内のバス停の点は16増えて3消えたが、分からないのりばは223のまま、400のりばの記録は1件も変わっていない（区ごとの数は `data/snapshots.ttl`、のりばごとの記録は `data/compare_osm.csv`）。待っていて埋まるものではなさそうなので、確認用の表を作った。
+- 2026年10月29日と12月28日のOpenStreetMapで同じ集計をした。その間に範囲内のバス停の点は16増えて3消えたが（`data/osm_changes.csv`）、分からないのりばは223のまま、400のりばの記録は1件も変わっていない（区ごとの数は `data/snapshots.ttl`、のりばごとの記録は `data/compare_osm.csv`）。待っていて埋まるものではなさそうなので、確認用の表を作った。
 
 ## OpenStreetMapだけで足りないのか
 
@@ -42,6 +43,7 @@ CSVでは、shelterが空のバス停と no のバス停を同じ「屋根なし
 - `data/all.ttl` 全部（9,821トリプル）。`data/<区>.ttl` 区ごと。のりばのURIは `data/iwatsuki.ttl#s17_1` の形
 - `data/routes.ttl` 路線8本　`data/snapshots.ttl` 時点ごとの集計
 - `data/compare_osm.csv` 10月29日と12月28日のOpenStreetMapの記録を、のりばごとに並べた表（`tools/compare_osm.py` で作り直せる）
+- `data/osm_changes.csv` その間に増えた16点と消えた3点の一覧
 - `data/survey.csv` 分からない223のりばの確認用の表。見た日・屋根・ベンチの欄が空いている
 - `data/dataset.ttl` 出どころとライセンス（DCAT、PROV、VoID）
 - `vocab.ttl` 語彙　`shapes.ttl` SHACL　`queries/` SPARQLの例
@@ -68,9 +70,9 @@ python tools/check.py .
 
 ## 更新
 
-データや語彙を変えるたびに、GitHub ActionsがSHACLの検査と全部のSPARQLを回す（`.github/workflows/check.yml`）。間違いの報告はGitHubのIssueで受ける。
+データや語彙を変えるたびに、GitHub ActionsがSHACLの検査と全部のSPARQLを回し、このREADMEの主な数字がデータと合うかも確かめる（`.github/workflows/check.yml`）。間違いの報告はGitHubのIssueで受ける。
 
-版は `data/dataset.ttl` の `owl:versionInfo` とGitHubのリリースで管理する。今は1.2.0。作り直しの目安は、市のフィードが更新されたときと、OpenStreetMapの書き足しを反映するとき。のりばのURIはフィードのstop_idから作るので、作り直しても変わらない（市がstop_idを変えた場合を除く）。
+版は `data/dataset.ttl` の `owl:versionInfo` とGitHubのリリースで管理する。今は1.2.1。作り直しの目安は、市のフィードが更新されたときと、OpenStreetMapの書き足しを反映するとき。のりばのURIはフィードのstop_idから作るので、作り直しても変わらない（市がstop_idを変えた場合を除く）。
 
 ## 限界
 
